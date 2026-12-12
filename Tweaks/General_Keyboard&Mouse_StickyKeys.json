@@ -1,0 +1,10 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Control Panel\\Accessibility\\StickyKeys",
+    "name": "Flags",
+    "value": "506",
+    "type": "string"
+  }
+]

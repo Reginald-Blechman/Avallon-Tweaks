@@ -1,0 +1,65 @@
+[
+  {
+    "op": "foreach_device",
+    "class": "Win32_USBController",
+    "filter": "PNPDeviceID LIKE '%PCI\\VEN_%'",
+    "commands": [
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{DevicePath}",
+        "name": "AllowIdleIrpInD3",
+        "value": 0,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{DevicePath}",
+        "name": "D3ColdSupported",
+        "value": 0,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{DevicePath}",
+        "name": "DeviceSelectiveSuspended",
+        "value": 0,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{DevicePath}",
+        "name": "EnableSelectiveSuspend",
+        "value": 0,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{DevicePath}",
+        "name": "EnhancedPowerManagementEnabled",
+        "value": 0,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{DevicePath}",
+        "name": "SelectiveSuspendEnabled",
+        "value": 0,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{DevicePath}",
+        "name": "SelectiveSuspendOn",
+        "value": 0,
+        "type": "dword"
+      }
+    ]
+  }
+]

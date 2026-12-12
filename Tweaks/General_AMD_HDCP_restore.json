@@ -1,0 +1,233 @@
+[
+  {
+    "op": "foreach_device",
+    "class": "Win32_VideoController",
+    "filter": "MatchingDeviceId LIKE '%VEN_1002%'",
+    "commands": [
+      {
+        "op": "registry_enum_subkeys",
+        "hive": "HKLM",
+        "path": "{AdapterPath}\\DAL2_DATA__2_0\\DisplayPath_0",
+        "filter": "^EDID_",
+        "commands": [
+          {
+            "op": "registry_delete",
+            "hive": "HKLM",
+            "path": "{SubKeyPath}\\Option",
+            "name": "ProtectionControl"
+          }
+        ]
+      },
+      {
+        "op": "registry_enum_subkeys",
+        "hive": "HKLM",
+        "path": "{AdapterPath}\\DAL2_DATA__2_0\\DisplayPath_1",
+        "filter": "^EDID_",
+        "commands": [
+          {
+            "op": "registry_delete",
+            "hive": "HKLM",
+            "path": "{SubKeyPath}\\Option",
+            "name": "ProtectionControl"
+          }
+        ]
+      },
+      {
+        "op": "registry_enum_subkeys",
+        "hive": "HKLM",
+        "path": "{AdapterPath}\\DAL2_DATA__2_0\\DisplayPath_2",
+        "filter": "^EDID_",
+        "commands": [
+          {
+            "op": "registry_delete",
+            "hive": "HKLM",
+            "path": "{SubKeyPath}\\Option",
+            "name": "ProtectionControl"
+          }
+        ]
+      },
+      {
+        "op": "registry_enum_subkeys",
+        "hive": "HKLM",
+        "path": "{AdapterPath}\\DAL2_DATA__2_0\\DisplayPath_3",
+        "filter": "^EDID_",
+        "commands": [
+          {
+            "op": "registry_delete",
+            "hive": "HKLM",
+            "path": "{SubKeyPath}\\Option",
+            "name": "ProtectionControl"
+          }
+        ]
+      },
+      {
+        "op": "registry_enum_subkeys",
+        "hive": "HKLM",
+        "path": "{AdapterPath}\\DAL2_DATA__2_0\\DisplayPath_4",
+        "filter": "^EDID_",
+        "commands": [
+          {
+            "op": "registry_delete",
+            "hive": "HKLM",
+            "path": "{SubKeyPath}\\Option",
+            "name": "ProtectionControl"
+          }
+        ]
+      },
+      {
+        "op": "registry_enum_subkeys",
+        "hive": "HKLM",
+        "path": "{AdapterPath}\\DAL2_DATA__2_0\\DisplayPath_5",
+        "filter": "^EDID_",
+        "commands": [
+          {
+            "op": "registry_delete",
+            "hive": "HKLM",
+            "path": "{SubKeyPath}\\Option",
+            "name": "ProtectionControl"
+          }
+        ]
+      },
+      {
+        "op": "registry_enum_subkeys",
+        "hive": "HKLM",
+        "path": "{AdapterPath}\\DAL2_DATA__2_0\\DisplayPath_6",
+        "filter": "^EDID_",
+        "commands": [
+          {
+            "op": "registry_delete",
+            "hive": "HKLM",
+            "path": "{SubKeyPath}\\Option",
+            "name": "ProtectionControl"
+          }
+        ]
+      },
+      {
+        "op": "registry_enum_subkeys",
+        "hive": "HKLM",
+        "path": "{AdapterPath}\\DAL2_DATA__2_0\\DisplayPath_7",
+        "filter": "^EDID_",
+        "commands": [
+          {
+            "op": "registry_delete",
+            "hive": "HKLM",
+            "path": "{SubKeyPath}\\Option",
+            "name": "ProtectionControl"
+          }
+        ]
+      },
+      {
+        "op": "registry_enum_subkeys",
+        "hive": "HKLM",
+        "path": "{AdapterPath}\\DAL2_DATA__2_0\\DisplayPath_8",
+        "filter": "^EDID_",
+        "commands": [
+          {
+            "op": "registry_delete",
+            "hive": "HKLM",
+            "path": "{SubKeyPath}\\Option",
+            "name": "ProtectionControl"
+          }
+        ]
+      },
+      {
+        "op": "registry_enum_subkeys",
+        "hive": "HKLM",
+        "path": "{AdapterPath}\\DAL2_DATA__2_0\\DisplayPath_9",
+        "filter": "^EDID_",
+        "commands": [
+          {
+            "op": "registry_delete",
+            "hive": "HKLM",
+            "path": "{SubKeyPath}\\Option",
+            "name": "ProtectionControl"
+          }
+        ]
+      },
+      {
+        "op": "registry_enum_subkeys",
+        "hive": "HKLM",
+        "path": "{AdapterPath}\\DAL2_DATA__2_0\\DisplayPath_10",
+        "filter": "^EDID_",
+        "commands": [
+          {
+            "op": "registry_delete",
+            "hive": "HKLM",
+            "path": "{SubKeyPath}\\Option",
+            "name": "ProtectionControl"
+          }
+        ]
+      },
+      {
+        "op": "registry_enum_subkeys",
+        "hive": "HKLM",
+        "path": "{AdapterPath}\\DAL2_DATA__2_0\\DisplayPath_11",
+        "filter": "^EDID_",
+        "commands": [
+          {
+            "op": "registry_delete",
+            "hive": "HKLM",
+            "path": "{SubKeyPath}\\Option",
+            "name": "ProtectionControl"
+          }
+        ]
+      },
+      {
+        "op": "registry_enum_subkeys",
+        "hive": "HKLM",
+        "path": "{AdapterPath}\\DAL2_DATA__2_0\\DisplayPath_12",
+        "filter": "^EDID_",
+        "commands": [
+          {
+            "op": "registry_delete",
+            "hive": "HKLM",
+            "path": "{SubKeyPath}\\Option",
+            "name": "ProtectionControl"
+          }
+        ]
+      },
+      {
+        "op": "registry_enum_subkeys",
+        "hive": "HKLM",
+        "path": "{AdapterPath}\\DAL2_DATA__2_0\\DisplayPath_13",
+        "filter": "^EDID_",
+        "commands": [
+          {
+            "op": "registry_delete",
+            "hive": "HKLM",
+            "path": "{SubKeyPath}\\Option",
+            "name": "ProtectionControl"
+          }
+        ]
+      },
+      {
+        "op": "registry_enum_subkeys",
+        "hive": "HKLM",
+        "path": "{AdapterPath}\\DAL2_DATA__2_0\\DisplayPath_14",
+        "filter": "^EDID_",
+        "commands": [
+          {
+            "op": "registry_delete",
+            "hive": "HKLM",
+            "path": "{SubKeyPath}\\Option",
+            "name": "ProtectionControl"
+          }
+        ]
+      },
+      {
+        "op": "registry_enum_subkeys",
+        "hive": "HKLM",
+        "path": "{AdapterPath}\\DAL2_DATA__2_0\\DisplayPath_15",
+        "filter": "^EDID_",
+        "commands": [
+          {
+            "op": "registry_delete",
+            "hive": "HKLM",
+            "path": "{SubKeyPath}\\Option",
+            "name": "ProtectionControl"
+          }
+        ]
+      }
+    ]
+  }
+]

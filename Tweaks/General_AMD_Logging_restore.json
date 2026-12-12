@@ -1,0 +1,10 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\amdlog",
+    "name": "Start",
+    "value": 2,
+    "type": "dword"
+  }
+]

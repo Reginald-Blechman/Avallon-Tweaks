@@ -1,0 +1,27 @@
+[
+  {
+    "op": "foreach_device",
+    "class": "Win32_VideoController",
+    "filter": "MatchingDeviceId LIKE '%VEN_1002%'",
+    "commands": [
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "AAF_NA"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "AntiAlias_NA"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "ASTT_NA"
+      }
+    ]
+  }
+]

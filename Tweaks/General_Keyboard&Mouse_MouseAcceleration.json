@@ -1,0 +1,26 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Control Panel\\Mouse",
+    "name": "MouseSpeed",
+    "value": "0",
+    "type": "string"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Control Panel\\Mouse",
+    "name": "MouseThreshold1",
+    "value": "0",
+    "type": "string"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Control Panel\\Mouse",
+    "name": "MouseThreshold2",
+    "value": "0",
+    "type": "string"
+  }
+]

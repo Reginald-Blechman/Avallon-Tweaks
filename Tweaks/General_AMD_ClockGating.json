@@ -1,0 +1,25 @@
+[
+  {
+    "op": "foreach_device",
+    "class": "Win32_VideoController",
+    "filter": "MatchingDeviceId LIKE '%VEN_1002%'",
+    "commands": [
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "EnableVceSwClockGating",
+        "value": 0,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "EnableUvdClockGating",
+        "value": 0,
+        "type": "dword"
+      }
+    ]
+  }
+]

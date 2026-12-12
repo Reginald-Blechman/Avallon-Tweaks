@@ -1,0 +1,21 @@
+[
+  {
+    "op": "foreach_device",
+    "class": "Win32_VideoController",
+    "filter": "MatchingDeviceId LIKE '%VEN_1002%'",
+    "commands": [
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "EnableUlps"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "EnableUlps_NA"
+      }
+    ]
+  }
+]

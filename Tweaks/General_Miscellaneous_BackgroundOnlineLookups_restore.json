@@ -1,0 +1,184 @@
+[
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+    "name": "EnableFontProviders",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows NT\\CurrentVersion\\Software Protection Platform",
+    "name": "NoGenTicket",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Device Metadata",
+    "name": "PreventDeviceMetadataFromNetwork",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Maps",
+    "name": "AutoDownloadAndUpdateMapData",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Maps",
+    "name": "AllowUntriggeredNetworkTrafficOnSettingsPage",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\WindowsMediaPlayer",
+    "name": "PreventCDDVDMetadataRetrieval",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\WindowsMediaPlayer",
+    "name": "PreventMusicFileMetadataRetrieval",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "Software\\Policies\\Microsoft\\Assistance\\Client\\1.0",
+    "name": "NoOnlineAssist",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "Software\\Policies\\Microsoft\\Assistance\\Client\\1.0",
+    "name": "NoImplicitFeedback",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\Themes",
+    "name": "EnableThemeFileRemoteResource",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "Software\\Policies\\Microsoft\\Windows NT\\Printers",
+    "name": "DisableWebPnPDownload",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\EventViewer",
+    "name": "MicrosoftEventVwrDisableLinks",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\PCHealth\\HelpSvc",
+    "name": "Headlines",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+    "name": "NoInternetOpenWith",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "Software\\Policies\\Microsoft\\Windows\\Explorer",
+    "name": "NoUseStoreOpenWith",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+    "name": "NoWebServices",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+    "name": "NoOnlinePrintsWizard",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+    "name": "NoPublishingWizard",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\PushToInstall",
+    "name": "DisablePushToInstall",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\StorageHealth",
+    "name": "AllowDiskHealthModelUpdates",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\WindowsMediaPlayer",
+    "name": "DisableAutoUpdate",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\WindowsMediaPlayer",
+    "name": "GroupPrivacyAcceptance",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\WindowsMediaPlayer",
+    "name": "PreventLibrarySharing",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Microsoft\\wcmsvc\\wifinetworkmanager\\config",
+    "name": "AutoConnectAllowedOEM",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Maps",
+    "name": "AllowOfflineMapsDownloadOverMeteredConnection",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\MixedReality",
+    "name": "FallbackDiagnostics",
+    "strict": true
+  }
+]

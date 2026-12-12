@@ -1,0 +1,51 @@
+[
+  {
+    "op": "foreach_device",
+    "class": "Win32_USBController",
+    "filter": "PNPDeviceID LIKE '%PCI\\VEN_%'",
+    "commands": [
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "SYSTEM\\CurrentControlSet\\Enum\\{PNPDeviceID}\\Device Parameters",
+        "name": "AllowIdleIrpInD3"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "SYSTEM\\CurrentControlSet\\Enum\\{PNPDeviceID}\\Device Parameters",
+        "name": "D3ColdSupported"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "SYSTEM\\CurrentControlSet\\Enum\\{PNPDeviceID}\\Device Parameters",
+        "name": "DeviceSelectiveSuspended"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "SYSTEM\\CurrentControlSet\\Enum\\{PNPDeviceID}\\Device Parameters",
+        "name": "EnableSelectiveSuspend"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "SYSTEM\\CurrentControlSet\\Enum\\{PNPDeviceID}\\Device Parameters",
+        "name": "EnhancedPowerManagementEnabled"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "SYSTEM\\CurrentControlSet\\Enum\\{PNPDeviceID}\\Device Parameters",
+        "name": "SelectiveSuspendEnabled"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "SYSTEM\\CurrentControlSet\\Enum\\{PNPDeviceID}\\Device Parameters",
+        "name": "SelectiveSuspendOn"
+      }
+    ]
+  }
+]

@@ -1,0 +1,49 @@
+[
+  {
+    "op": "foreach_device",
+    "class": "Win32_VideoController",
+    "filter": "MatchingDeviceId LIKE '%VEN_1002%'",
+    "commands": [
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "DisableSAMUPowerGating",
+        "value": 1,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "DisableUVDPowerGatingDynamic",
+        "value": 1,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "DisableVCEPowerGating",
+        "value": 1,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "DisablePowerGating",
+        "value": 1,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "DisableDrmdmaPowerGating",
+        "value": 1,
+        "type": "dword"
+      }
+    ]
+  }
+]

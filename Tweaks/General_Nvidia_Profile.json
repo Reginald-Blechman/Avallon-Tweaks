@@ -1,0 +1,6 @@
+[
+  {
+    "op": "powershell_inline",
+    "id": "$zipUrl   = \"https://github.com/Orbmu2k/nvidiaProfileInspector/releases/download/2.4.0.19/nvidiaProfileInspector.zip\"\r\n$zipPath  = \"$env:TEMP\\nvidiaProfileInspector.zip\"\r\n$destPath = \"C:\\NvidiaProfileInspector\"\r\n$nipUrl   = \"https://github.com/ancel1x/Ancels-Performance-Batch/raw/main/bin/ancel_nv_profile.nip\"\r\n$nipPath  = \"$destPath\\ancel_nv_profile.nip\"\r\n$exePath  = \"$destPath\\nvidiaProfileInspector.exe\"\r\n\r\nInvoke-WebRequest -Uri $zipUrl -OutFile $zipPath\r\n\r\nExpand-Archive -Path $zipPath -DestinationPath $destPath -Force\r\n\r\nInvoke-WebRequest -Uri $nipUrl -OutFile $nipPath\r\n\r\nif (Test-Path $exePath) {\r\n    Start-Process -FilePath $exePath -ArgumentList \"`\"$nipPath`\"\" -Wait\r\n}\r\n\r\nRemove-Item -Path $zipPath -ErrorAction SilentlyContinue\r\n\r\n# Give a small buffer time after process exit before cleanup\r\nStart-Sleep -Seconds 5\r\n\r\n# Cleanup the extracted folder\r\nRemove-Item -Path $destPath -Recurse -Force -ErrorAction SilentlyContinue"
+  }
+]

@@ -1,0 +1,6 @@
+[
+  {
+    "op": "powershell_inline",
+    "id": "$services = @(\n    \"AMD Crash Defender Service\"\n)\nforeach ($service in $services) {\n    if (Get-Service -Name $service -ErrorAction SilentlyContinue) {\n        Stop-Service -Name $service -Force -Confirm:$false -ErrorAction SilentlyContinue\n        Set-Service -Name $service -StartupType Disabled\n    }\n}\n$path = \"HKLM:\\SYSTEM\\CurrentControlSet\\Services\\amdfendr\"\nif (Test-Path $path) {\n    New-ItemProperty -Path $path -Name \"Start\" -Value 4 -PropertyType DWord -Force | Out-Null\n}\n$path = \"HKLM:\\SYSTEM\\CurrentControlSet\\Services\\amdfendrmgr\"\nif (Test-Path $path) {\n    New-ItemProperty -Path $path -Name \"Start\" -Value 4 -PropertyType DWord -Force | Out-Null\n}"
+  }
+]

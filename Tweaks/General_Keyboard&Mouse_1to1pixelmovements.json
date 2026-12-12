@@ -1,0 +1,10 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Control Panel\\Mouse",
+    "name": "MouseSensitivity",
+    "value": "10",
+    "type": "string"
+  }
+]

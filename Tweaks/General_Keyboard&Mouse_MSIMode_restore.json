@@ -1,0 +1,28 @@
+[
+  {
+    "op": "foreach_device",
+    "class": "Win32_PnPEntity",
+    "filter": "PNPDeviceID LIKE 'PCI\\%'",
+    "commands": [
+      {
+        "op": "if_registry_exists",
+        "hive": "HKLM",
+        "path": "SOFTWARE\\AvallonTweakingUtility\\TweakState\\UsbMsi\\{PNPDeviceID}",
+        "name": "CreatedMSISupported",
+        "then": [
+          {
+            "op": "registry_delete",
+            "hive": "HKLM",
+            "path": "SYSTEM\\CurrentControlSet\\Enum\\{PNPDeviceID}\\Device Parameters\\Interrupt Management\\MessageSignaledInterruptProperties",
+            "name": "MSISupported"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "op": "registry_delete_key",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\AvallonTweakingUtility\\TweakState\\UsbMsi"
+  }
+]

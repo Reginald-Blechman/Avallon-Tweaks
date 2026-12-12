@@ -1,0 +1,10 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Intel\\GMM",
+    "name": "DedicatedSegmentSize",
+    "value": 512,
+    "type": "dword"
+  }
+]

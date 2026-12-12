@@ -1,0 +1,11 @@
+[
+  {
+    "op": "service_stop",
+    "name": "AMD External Events Utility"
+  },
+  {
+    "op": "service_config",
+    "name": "AMD External Events Utility",
+    "startType": "disabled"
+  }
+]

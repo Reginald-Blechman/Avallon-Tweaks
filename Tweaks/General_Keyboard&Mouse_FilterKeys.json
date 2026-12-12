@@ -1,0 +1,10 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Control Panel\\Accessibility\\Keyboard Response",
+    "name": "Flags",
+    "value": "122",
+    "type": "string"
+  }
+]

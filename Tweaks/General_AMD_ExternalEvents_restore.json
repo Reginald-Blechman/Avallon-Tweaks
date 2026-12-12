@@ -1,0 +1,11 @@
+[
+  {
+    "op": "service_config",
+    "name": "AMD External Events Utility",
+    "startType": "auto"
+  },
+  {
+    "op": "service_start",
+    "name": "AMD External Events Utility"
+  }
+]

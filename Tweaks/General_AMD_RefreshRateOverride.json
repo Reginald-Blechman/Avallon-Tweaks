@@ -1,0 +1,17 @@
+[
+  {
+    "op": "foreach_device",
+    "class": "Win32_VideoController",
+    "filter": "MatchingDeviceId LIKE '%VEN_1002%'",
+    "commands": [
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "3D_Refresh_Rate_Override_DEF",
+        "value": 0,
+        "type": "dword"
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "hive": "HKLM",
+    "name": "MaintenanceDisabled",
+    "op": "registry_delete",
+    "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\Maintenance"
+  }
+]

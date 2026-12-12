@@ -1,0 +1,20 @@
+[
+  {
+    "op": "foreach_device",
+    "class": "Win32_VideoController",
+    "filter": "MatchingDeviceId LIKE '%VEN_1002%'",
+    "commands": [
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}\\UMD",
+        "name": "TFQ",
+        "value": [
+          50,
+          0
+        ],
+        "type": "binary"
+      }
+    ]
+  }
+]
