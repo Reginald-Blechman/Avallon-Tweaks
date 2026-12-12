@@ -1,0 +1,44 @@
+[
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\System",
+    "name": "AllowExperimentation"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\PolicyManager\\default\\System\\AllowExperimentation",
+    "name": "value",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\PreviewBuilds",
+    "name": "AllowBuildPreview",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\PreviewBuilds",
+    "name": "EnableConfigFlighting",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\PreviewBuilds",
+    "name": "EnableExperimentation",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\WindowsUpdate",
+    "name": "ManagePreviewBuildsPolicyValue",
+    "strict": true
+  }
+]

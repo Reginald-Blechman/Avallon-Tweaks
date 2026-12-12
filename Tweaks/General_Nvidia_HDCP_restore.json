@@ -1,0 +1,22 @@
+[
+  {
+    "op": "registry_enum_subkeys",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Class\\{4d36e968-e325-11ce-bfc1-08002be10318}",
+    "filter": "^\\d{4}$",
+    "commands": [
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "RMHdcpKeyGlobZero"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "RmDisableHdcp22"
+      }
+    ]
+  }
+]

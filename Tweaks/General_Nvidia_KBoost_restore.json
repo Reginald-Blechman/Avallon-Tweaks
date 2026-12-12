@@ -1,0 +1,33 @@
+[
+  {
+    "op": "foreach_device",
+    "class": "Win32_VideoController",
+    "filter": "MatchingDeviceId LIKE '%VEN_10DE%'",
+    "commands": [
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "PerfLevelSrc"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "PowerMizerEnable"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "PowerMizerLevel"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "PowerMizerLevelAC"
+      }
+    ]
+  }
+]

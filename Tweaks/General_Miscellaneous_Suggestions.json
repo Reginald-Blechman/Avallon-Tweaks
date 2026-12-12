@@ -1,0 +1,574 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SystemPaneSuggestionsEnabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-338388Enabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-314559Enabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-280815Enabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-314563Enabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-338393Enabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-353694Enabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-353696Enabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-310093Enabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-202914Enabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-338387Enabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-338389Enabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-353698Enabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-202913Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-280797Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-280810Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-280811Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-280812Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-280814Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-280817Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-310091Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-310092Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-310094Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-314558Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-314562Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-314566Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-314567Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-338380Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-338381Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-338382Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-338386Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-353695Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-353697Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-353699Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-88000044Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-88000045Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-88000105Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-88000106Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-88000161Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-88000162Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-88000163Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-88000164Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-88000165Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-88000166Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-88000530Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContent-88000531Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "FeatureManagementEnabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+    "name": "DisableCloudOptimizedContent",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+    "name": "DisableConsumerAccountStateContent",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+    "name": "DisableGetStarted",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Policies\\Microsoft\\Windows\\CloudContent",
+    "name": "DisableThirdPartySuggestions",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "Start_IrisRecommendations",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "Start_AccountNotifications",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "Start_RecoPersonalizedSites",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "ShowSyncProviderNotifications",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\UserProfileEngagement",
+    "name": "ScoobeSystemSettingEnabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Explorer",
+    "name": "HideRecommendedPersonalizedSites",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\WindowsInkWorkspace",
+    "name": "AllowSuggestedAppsInWindowsInkWorkspace",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CurrentVersion\\AccountNotifications",
+    "name": "DisableAccountNotifications",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+    "name": "AllowOnlineTips",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\EdgeUI",
+    "name": "DisableHelpSticker",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Policies\\Microsoft\\Windows\\Explorer",
+    "name": "NoBalloonFeatureAdvertisements",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "ShowRecommendations",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\SystemSettings\\AccountNotifications",
+    "name": "EnableAccountNotifications",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "Start_JoinMeetingRecommendations",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  }
+]

@@ -1,0 +1,129 @@
+[
+  {
+    "op": "foreach_device",
+    "class": "Win32_VideoController",
+    "filter": "MatchingDeviceId LIKE '%VEN_10DE%'",
+    "commands": [
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMAllowECCPageRetirementSLI",
+        "value": 0,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMNoECCFBScrub",
+        "value": 1,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMGuestECCState",
+        "value": 0,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMAssertOnEccErrors",
+        "value": 0,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMSystemCrashOnEccDBE",
+        "value": 0,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMNoECCFuseCheck",
+        "value": 1,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMDisableSwdxDirectCtxswScrub",
+        "value": 1,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMDisableRamchainScrub",
+        "value": 1,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMInitScrub",
+        "value": 0,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMDisableFastScrubber",
+        "value": 1,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMDisableScrubOnFree",
+        "value": 1,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMDisableAsyncMemScrub",
+        "value": 1,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMEnableSMECC",
+        "value": 0,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMEnableSHMECC",
+        "value": 0,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMEnableL1ECC",
+        "value": 0,
+        "type": "dword"
+      }
+    ]
+  }
+]

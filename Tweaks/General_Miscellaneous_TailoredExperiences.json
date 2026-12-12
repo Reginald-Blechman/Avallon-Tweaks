@@ -1,0 +1,28 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Privacy",
+    "name": "TailoredExperiencesWithDiagnosticDataEnabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Policies\\Microsoft\\Windows\\CloudContent",
+    "name": "DisableTailoredExperiencesWithDiagnosticData",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo",
+    "name": "Enabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  }
+]

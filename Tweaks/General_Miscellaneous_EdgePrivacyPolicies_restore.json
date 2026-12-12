@@ -1,0 +1,520 @@
+[
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "DiagnosticData",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "PersonalizationReportingEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "UserFeedbackAllowed",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "SpotlightExperiencesAndRecommendationsEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "ShowRecommendationsEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Internet Explorer\\FlipAhead",
+    "name": "Enabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Internet Explorer\\VersionManager",
+    "name": "DownloadVersionList",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Internet Explorer\\Restrictions",
+    "name": "NoCrashDetection",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Internet Explorer",
+    "name": "AllowServicePoweredQSA",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Internet Explorer\\Geolocation",
+    "name": "PolicyDisableGeolocation",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Internet Explorer\\SearchScopes",
+    "name": "ShowSearchSuggestionsGlobal",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\CurrentVersion\\Explorer\\AutoComplete",
+    "name": "AutoSuggest",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Internet Explorer\\DomainSuggestion",
+    "name": "Enabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Zones\\3",
+    "name": "160A",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Lockdown_Zones\\3",
+    "name": "160A",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Zones\\1",
+    "name": "160A",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Lockdown_Zones\\1",
+    "name": "160A",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Zones\\0",
+    "name": "160A",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Lockdown_Zones\\0",
+    "name": "160A",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Zones\\4",
+    "name": "160A",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Lockdown_Zones\\4",
+    "name": "160A",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Zones\\2",
+    "name": "160A",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Lockdown_Zones\\2",
+    "name": "160A",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "Software\\Policies\\Microsoft\\Internet Explorer\\Restrictions",
+    "name": "NoHelpItemSendFeedback",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Internet Explorer\\Feeds",
+    "name": "BackgroundSyncStatus",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Internet Explorer\\Suggested Sites",
+    "name": "Enabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Internet Explorer\\Safety\\PrivacIE",
+    "name": "DisableLogging",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "SearchSuggestEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "AlternateErrorPagesEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "ResolveNavigationErrorsUseWebService",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "NetworkPredictionOptions",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "EdgeShoppingAssistantEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "CopilotPageContext",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "CopilotCDPPageContext",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "ConfigureDoNotTrack",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "EdgeEnhanceImagesEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "MicrosoftEditorProofingEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "MicrosoftEditorSynonymsEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "AddressBarMicrosoftSearchInBingProviderEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "BingAdsSuppression",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "NewTabPageContentEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "NewTabPageHideDefaultTopSites",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "PromotionalTabsEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "ShowMicrosoftRewards",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "WebWidgetAllowed",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "StartupBoostEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "BackgroundModeEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "EdgeFollowEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "ShowAcrobatSubscriptionButton",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "ExperimentationAndConfigurationServiceControl",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "SendSiteInfoToImproveServices",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "LinkedAccountEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "PaymentMethodQueryEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "GuidedSwitchEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "QuickSearchShowMiniMenu",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "ComposeInlineEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "Microsoft365CopilotChatIconEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "DiscoverPageContextEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "EdgeAssetDeliveryServiceEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "HideFirstRunExperience",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "StandaloneHubsSidebarEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "EdgeEntraCopilotPageContext",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "GenAILocalFoundationalModelSettings",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "NewTabPageAllowedBackgroundTypes",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "EdgeWalletCheckoutEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "WebWidgetIsEnabledOnStartup",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "ShowPDFDefaultRecommendationsEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "DefaultBrowserSettingsCampaignEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "AutoImportAtFirstRun",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "AIGenThemesEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "SearchInSidebarEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "TabServicesEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "MetricsReportingEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "InAppSupportEnabled",
+    "strict": true
+  }
+]

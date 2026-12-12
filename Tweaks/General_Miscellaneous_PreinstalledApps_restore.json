@@ -1,0 +1,38 @@
+[
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "PreInstalledAppsEnabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SilentInstalledAppsEnabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "OemPreInstalledAppsEnabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "ContentDeliveryAllowed"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "SubscribedContentEnabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+    "name": "PreInstalledAppsEverEnabled"
+  }
+]

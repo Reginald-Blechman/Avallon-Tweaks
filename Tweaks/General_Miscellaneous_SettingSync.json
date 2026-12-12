@@ -1,0 +1,109 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync\\Groups\\Accessibility",
+    "name": "Enabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync\\Groups\\AppSync",
+    "name": "Enabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync\\Groups\\BrowserSettings",
+    "name": "Enabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync\\Groups\\Credentials",
+    "name": "Enabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync\\Groups\\DesktopTheme",
+    "name": "Enabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync\\Groups\\Language",
+    "name": "Enabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync\\Groups\\PackageState",
+    "name": "Enabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync\\Groups\\Personalization",
+    "name": "Enabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync\\Groups\\StartLayout",
+    "name": "Enabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync\\Groups\\Windows",
+    "name": "Enabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\SettingSync",
+    "name": "DisableSettingSync",
+    "value": 2,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\SettingSync",
+    "name": "DisableSettingSyncUserOverride",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Experience",
+    "name": "AllowSyncMySettings",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  }
+]

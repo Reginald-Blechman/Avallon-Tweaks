@@ -1,0 +1,58 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers",
+    "name": "TdrLevel",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers",
+    "name": "TdrDelay",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers",
+    "name": "TdrDdiDelay",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers",
+    "name": "TdrDebugMode",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers",
+    "name": "TdrLimitCount",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers",
+    "name": "TdrLimitTime",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers",
+    "name": "TdrTestMode",
+    "value": 0,
+    "type": "dword"
+  }
+]

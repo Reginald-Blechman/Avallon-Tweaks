@@ -1,0 +1,58 @@
+[
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Dsh",
+    "name": "DisableWidgetsOnLockScreen",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Dsh",
+    "name": "DisableWidgetsBoard",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\NewsAndInterests",
+    "name": "AllowNewsAndInterests",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\NewsAndInterests",
+    "name": "DisableWidgetsBoard",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Lock Screen",
+    "name": "LockScreenWidgetsEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Lock Screen",
+    "name": "LockScreenWidgetsSystemCurationEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "TaskbarMn",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Chat",
+    "name": "ChatIcon",
+    "strict": true
+  }
+]

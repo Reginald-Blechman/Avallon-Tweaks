@@ -1,0 +1,342 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\activity",
+    "name": "Value",
+    "value": "Deny",
+    "type": "string"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\appDiagnostics",
+    "name": "Value",
+    "value": "Deny",
+    "type": "string"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\appointments",
+    "name": "Value",
+    "value": "Deny",
+    "type": "string"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\bluetoothSync",
+    "name": "Value",
+    "value": "Deny",
+    "type": "string"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\broadFileSystemAccess",
+    "name": "Value",
+    "value": "Deny",
+    "type": "string"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\cellularData",
+    "name": "Value",
+    "value": "Deny",
+    "type": "string"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\chat",
+    "name": "Value",
+    "value": "Deny",
+    "type": "string"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\contacts",
+    "name": "Value",
+    "value": "Deny",
+    "type": "string"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\documentsLibrary",
+    "name": "Value",
+    "value": "Deny",
+    "type": "string"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\email",
+    "name": "Value",
+    "value": "Deny",
+    "type": "string"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\gazeInput",
+    "name": "Value",
+    "value": "Deny",
+    "type": "string"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\location",
+    "name": "Value",
+    "value": "Deny",
+    "type": "string"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\phoneCall",
+    "name": "Value",
+    "value": "Deny",
+    "type": "string"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\phoneCallHistory",
+    "name": "Value",
+    "value": "Deny",
+    "type": "string"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\picturesLibrary",
+    "name": "Value",
+    "value": "Deny",
+    "type": "string"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\radios",
+    "name": "Value",
+    "value": "Deny",
+    "type": "string"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\userAccountInformation",
+    "name": "Value",
+    "value": "Deny",
+    "type": "string"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\userDataTasks",
+    "name": "Value",
+    "value": "Deny",
+    "type": "string"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\userNotificationListener",
+    "name": "Value",
+    "value": "Deny",
+    "type": "string"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\videosLibrary",
+    "name": "Value",
+    "value": "Deny",
+    "type": "string"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+    "name": "LetAppsAccessAccountInfo",
+    "value": 2,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+    "name": "LetAppsAccessContacts",
+    "value": 2,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+    "name": "LetAppsAccessCalendar",
+    "value": 2,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+    "name": "LetAppsAccessCallHistory",
+    "value": 2,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+    "name": "LetAppsAccessEmail",
+    "value": 2,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+    "name": "LetAppsAccessMessaging",
+    "value": 2,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+    "name": "LetAppsAccessMotion",
+    "value": 2,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+    "name": "LetAppsAccessTasks",
+    "value": 2,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+    "name": "LetAppsAccessPhone",
+    "value": 2,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+    "name": "LetAppsAccessNotifications",
+    "value": 2,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+    "name": "LetAppsAccessGazeInput",
+    "value": 2,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+    "name": "LetAppsGetDiagnosticInfo",
+    "value": 2,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\AppPrivacy",
+    "name": "LetAppsAccessGraphicsCaptureWithoutBorder",
+    "value": 2,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\AppPrivacy",
+    "name": "LetAppsAccessHumanPresence",
+    "value": 2,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\AppPrivacy",
+    "name": "LetAppsAccessLocation",
+    "value": 2,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\AppPrivacy",
+    "name": "LetAppsSyncWithDevices",
+    "value": 2,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\AppPrivacy",
+    "name": "LetAppsAccessTrustedDevices",
+    "value": 2,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\AppPrivacy",
+    "name": "LetAppsAccessBackgroundSpatialPerception",
+    "value": 2,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\AppPrivacy",
+    "name": "LetAppsAccessForegroundText",
+    "value": 2,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Location",
+    "name": "EnableLocation",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  }
+]

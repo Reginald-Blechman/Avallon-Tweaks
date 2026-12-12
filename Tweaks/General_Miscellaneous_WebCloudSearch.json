@@ -1,0 +1,200 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Search",
+    "name": "BingSearchEnabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Search",
+    "name": "CortanaConsent",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+    "name": "ConnectedSearchUseWeb",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+    "name": "DisableWebSearch",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+    "name": "AllowCloudSearch",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+    "name": "AllowCortana",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+    "name": "AllowSearchToUseLocation",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+    "name": "ConnectedSearchPrivacy",
+    "value": 3,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Policies\\Microsoft\\Windows\\Explorer",
+    "name": "DisableSearchBoxSuggestions",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\SearchSettings",
+    "name": "IsDynamicSearchBoxEnabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\SearchSettings",
+    "name": "IsMSACloudSearchEnabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\SearchSettings",
+    "name": "IsAADCloudSearchEnabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+    "name": "PreventRemoteQueries",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+    "name": "ConnectedSearchUseWebOverMeteredConnections",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+    "name": "AllowCortanaAboveLock",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+    "name": "NoSearchInternetInStartMenu",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Policies\\Microsoft\\Windows\\Explorer",
+    "name": "NoSearchInternetTryHarderButton",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Search",
+    "name": "AllowStoringImagesFromVisionSearch",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Search",
+    "name": "AllowSearchHighlights",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\SearchSettings",
+    "name": "IsDeviceSearchHistoryEnabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+    "name": "EnableDynamicContentInWSB",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\Windows Search\\Gather\\Windows\\SystemIndex",
+    "name": "RespectPowerModes",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  }
+]

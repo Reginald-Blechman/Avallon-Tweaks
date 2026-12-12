@@ -1,0 +1,41 @@
+[
+  {
+    "op": "foreach_device",
+    "class": "Win32_VideoController",
+    "filter": "MatchingDeviceId LIKE '%VEN_10DE%'",
+    "commands": [
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMDisableGpuASPMFlags",
+        "value": 1,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMSbiosEnableASPMDT",
+        "value": 0,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMEnableASPMDT",
+        "value": 0,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMEnableASPMAtLoad",
+        "value": 0,
+        "type": "dword"
+      }
+    ]
+  }
+]

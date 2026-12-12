@@ -1,0 +1,83 @@
+[
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync\\Groups\\Accessibility",
+    "name": "Enabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync\\Groups\\AppSync",
+    "name": "Enabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync\\Groups\\BrowserSettings",
+    "name": "Enabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync\\Groups\\Credentials",
+    "name": "Enabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync\\Groups\\DesktopTheme",
+    "name": "Enabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync\\Groups\\Language",
+    "name": "Enabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync\\Groups\\PackageState",
+    "name": "Enabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync\\Groups\\Personalization",
+    "name": "Enabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync\\Groups\\StartLayout",
+    "name": "Enabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SettingSync\\Groups\\Windows",
+    "name": "Enabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\SettingSync",
+    "name": "DisableSettingSync",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\SettingSync",
+    "name": "DisableSettingSyncUserOverride",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Experience",
+    "name": "AllowSyncMySettings",
+    "strict": true
+  }
+]

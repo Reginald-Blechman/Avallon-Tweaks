@@ -1,0 +1,41 @@
+[
+  {
+    "op": "foreach_device",
+    "class": "Win32_PnPEntity",
+    "filter": "PNPDeviceID LIKE 'PCI\\VEN_10DE%'",
+    "commands": [
+      {
+        "op": "registry_enum_subkeys",
+        "hive": "HKLM",
+        "path": "SYSTEM\\CurrentControlSet\\Control\\DeviceClasses\\{5b45201d-f2f2-4f3b-85bb-30ff1f953599}",
+        "filter": "(?i)^##\\?#PCI#{DeviceID}#",
+        "commands": [
+          {
+            "op": "if_not_registry_exists",
+            "hive": "HKLM",
+            "path": "SYSTEM\\CurrentControlSet\\Enum\\{PNPDeviceID}\\Device Parameters\\Interrupt Management\\MessageSignaledInterruptProperties",
+            "name": "MSISupported",
+            "then": [
+              {
+                "op": "registry_set",
+                "hive": "HKLM",
+                "path": "SOFTWARE\\AvallonTweakingUtility\\TweakState\\NvidiaMsi\\{PNPDeviceID}",
+                "name": "CreatedMSISupported",
+                "value": 1,
+                "type": "dword"
+              },
+              {
+                "op": "registry_set",
+                "hive": "HKLM",
+                "path": "SYSTEM\\CurrentControlSet\\Enum\\{PNPDeviceID}\\Device Parameters\\Interrupt Management\\MessageSignaledInterruptProperties",
+                "name": "MSISupported",
+                "value": 1,
+                "type": "dword"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

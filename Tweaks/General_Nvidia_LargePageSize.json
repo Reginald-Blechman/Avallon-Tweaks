@@ -1,0 +1,25 @@
+[
+  {
+    "op": "foreach_device",
+    "class": "Win32_VideoController",
+    "filter": "MatchingDeviceId LIKE '%VEN_10DE%'",
+    "commands": [
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RmEnableLargePageSizeSysmemDefault",
+        "value": 1,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMAllowSysmemLargePages",
+        "value": 1,
+        "type": "dword"
+      }
+    ]
+  }
+]

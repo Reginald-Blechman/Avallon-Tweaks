@@ -1,0 +1,30 @@
+[
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\OneDrive",
+    "name": "PreventNetworkTrafficPreUserSignIn",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "name": "MSAOptional",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\OneDrive",
+    "name": "DisableMeteredNetworkFileSync",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\OneDrive",
+    "name": "DisableLibrariesDefaultSaveToOneDrive",
+    "strict": true
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Search",
+    "name": "HistoryViewEnabled",
+    "value": 0,
+    "type": "dword"
+  }
+]

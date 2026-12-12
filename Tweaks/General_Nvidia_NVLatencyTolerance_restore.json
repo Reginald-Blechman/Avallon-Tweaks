@@ -1,0 +1,123 @@
+[
+  {
+    "op": "foreach_device",
+    "class": "Win32_VideoController",
+    "filter": "MatchingDeviceId LIKE '%VEN_10DE%'",
+    "commands": [
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "PciLatencyTimerControl"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "D3PCLatency"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "F1TransitionLatency"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "LOWLATENCY"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "Node3DLowLatency"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMDeepL1EntryLatencyUsec"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RmGspcMaxFtuS"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RmGspcMinFtuS"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RmGspcPerioduS"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMLpwrEiIdleThresholdUs"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMLpwrGrIdleThresholdUs"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMLpwrGrRgIdleThresholdUs"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMLpwrMsIdleThresholdUs"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "VRDirectFlipDPCDelayUs"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "VRDirectFlipTimingMarginUs"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "VRDirectJITFlipMsHybridFlipDelayUs"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "vrrCursorMarginUs"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "vrrDeflickerMarginUs"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "vrrDeflickerMaxUs"
+      }
+    ]
+  }
+]

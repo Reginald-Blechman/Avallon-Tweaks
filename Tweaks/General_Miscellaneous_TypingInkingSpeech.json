@@ -1,0 +1,182 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\InputPersonalization",
+    "name": "RestrictImplicitTextCollection",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\InputPersonalization",
+    "name": "RestrictImplicitInkCollection",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Personalization\\Settings",
+    "name": "AcceptedPrivacyPolicy",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\InputPersonalization",
+    "name": "AllowInputPersonalization",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\TextInput",
+    "name": "AllowLinguisticDataCollection",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\input\\Settings",
+    "name": "InsightsEnabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\InputMethod\\Settings\\CHS",
+    "name": "AutoShowCloudSuggestion",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Speech_OneCore\\Settings\\OnlineSpeechPrivacy",
+    "name": "HasAccepted",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Speech",
+    "name": "AllowSpeechModelUpdate",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Speech_OneCore\\Settings\\VoiceActivation\\UserPreferenceForAllApps",
+    "name": "AgentActivationEnabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+    "name": "LetAppsActivateWithVoice",
+    "value": 2,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+    "name": "LetAppsActivateWithVoiceAboveLock",
+    "value": 2,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "software\\policies\\microsoft\\ime\\imejp",
+    "name": "SaveAutoTuneDataToFile",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "software\\policies\\microsoft\\ime\\shared",
+    "name": "SearchPlugin",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Policies\\Microsoft\\InputMethod\\Settings\\Shared",
+    "name": "Enable Cloud Candidate",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Policies\\Microsoft\\InputMethod\\Settings\\CHS",
+    "name": "Enable Cloud Candidate",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Policies\\Microsoft\\InputPersonalization",
+    "name": "RestrictImplicitTextCollection",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Policies\\Microsoft\\InputPersonalization",
+    "name": "RestrictImplicitInkCollection",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\TextInput",
+    "name": "AllowIMELogging",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\TextInput",
+    "name": "AllowTextInputSuggestionUpdate",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  }
+]

@@ -1,0 +1,99 @@
+[
+  {
+    "op": "foreach_device",
+    "class": "Win32_VideoController",
+    "filter": "MatchingDeviceId LIKE '%VEN_10DE%'",
+    "commands": [
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMAllowECCPageRetirementSLI"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMNoECCFBScrub"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMGuestECCState"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMAssertOnEccErrors"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMSystemCrashOnEccDBE"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMNoECCFuseCheck"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMDisableSwdxDirectCtxswScrub"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMDisableRamchainScrub"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMInitScrub"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMDisableFastScrubber"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMDisableScrubOnFree"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMDisableAsyncMemScrub"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMEnableSMECC"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMEnableSHMECC"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMEnableL1ECC"
+      }
+    ]
+  }
+]

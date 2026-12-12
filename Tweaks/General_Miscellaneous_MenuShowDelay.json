@@ -1,0 +1,10 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Control Panel\\Desktop",
+    "name": "MenuShowDelay",
+    "value": 0,
+    "type": "dword"
+  }
+]

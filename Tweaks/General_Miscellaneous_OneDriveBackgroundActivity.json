@@ -1,0 +1,38 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\OneDrive",
+    "name": "PreventNetworkTrafficPreUserSignIn",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "name": "MSAOptional",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\OneDrive",
+    "name": "DisableMeteredNetworkFileSync",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\OneDrive",
+    "name": "DisableLibrariesDefaultSaveToOneDrive",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  }
+]

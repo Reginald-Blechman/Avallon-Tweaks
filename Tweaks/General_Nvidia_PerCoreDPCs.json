@@ -1,0 +1,42 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\nvlddmkm",
+    "name": "RmGpsPsEnablePerCpuCoreDpc",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\nvlddmkm\\NVAPI",
+    "name": "RmGpsPsEnablePerCpuCoreDpc",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\nvlddmkm\\Global\\NVTweak",
+    "name": "RmGpsPsEnablePerCpuCoreDpc",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers",
+    "name": "RmGpsPsEnablePerCpuCoreDpc",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "RmGpsPsEnablePerCpuCoreDpc",
+    "value": 1,
+    "type": "dword"
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "op": "foreach_device",
+    "class": "Win32_VideoController",
+    "filter": "MatchingDeviceId LIKE '%VEN_10DE%'",
+    "commands": [
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "PreferSystemMemoryContiguous",
+        "value": 1,
+        "type": "dword"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RMDisableNoncontigAlloc",
+        "value": 1,
+        "type": "dword"
+      }
+    ]
+  }
+]

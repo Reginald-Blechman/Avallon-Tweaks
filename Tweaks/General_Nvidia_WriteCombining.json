@@ -1,0 +1,25 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\nvlddmkm",
+    "name": "DisableWriteCombining",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "foreach_device",
+    "class": "Win32_VideoController",
+    "filter": "MatchingDeviceId LIKE '%VEN_10DE%'",
+    "commands": [
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{AdapterPath}",
+        "name": "RmForceDisableIomapWC",
+        "value": 1,
+        "type": "dword"
+      }
+    ]
+  }
+]
