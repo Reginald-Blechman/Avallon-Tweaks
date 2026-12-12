@@ -1,0 +1,32 @@
+[
+  {
+    "op": "exec",
+    "program": "netsh",
+    "args": [
+      "int",
+      "ipv6",
+      "set",
+      "global",
+      "loopbacklargemtu=disable"
+    ],
+    "timeoutSecs": 30,
+    "expectedExitCodes": [
+      0
+    ]
+  },
+  {
+    "op": "exec",
+    "program": "netsh",
+    "args": [
+      "int",
+      "ipv4",
+      "set",
+      "global",
+      "loopbacklargemtu=disable"
+    ],
+    "timeoutSecs": 30,
+    "expectedExitCodes": [
+      0
+    ]
+  }
+]

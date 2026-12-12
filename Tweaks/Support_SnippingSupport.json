@@ -1,0 +1,58 @@
+[
+  {
+    "op": "registry_enum_subkeys",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services",
+    "filter": "^CaptureService.*$",
+    "commands": [
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "Start",
+        "value": 2,
+        "type": "dword"
+      }
+    ]
+  },
+  {
+    "op": "registry_enum_subkeys",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services",
+    "filter": "(?i)^CaptureService_[0-9a-f]+$",
+    "commands": [
+      {
+        "op": "service_start",
+        "name": "{SubKeyName}"
+      }
+    ]
+  },
+  {
+    "op": "registry_enum_subkeys",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services",
+    "filter": "^cbdhsvc.*$",
+    "commands": [
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "Start",
+        "value": 2,
+        "type": "dword"
+      }
+    ]
+  },
+  {
+    "op": "registry_enum_subkeys",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services",
+    "filter": "(?i)^cbdhsvc_[0-9a-f]+$",
+    "commands": [
+      {
+        "op": "service_start",
+        "name": "{SubKeyName}"
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\LanmanServer\\Parameters",
+    "name": "Size",
+    "value": 1,
+    "type": "dword"
+  }
+]

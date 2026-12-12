@@ -1,0 +1,10 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
+    "name": "DefaultTTL",
+    "value": 64,
+    "type": "dword"
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "op": "net_ip_interface_set",
+    "includeHidden": true,
+    "weakHostSend": "Disabled",
+    "weakHostReceive": "Disabled"
+  }
+]

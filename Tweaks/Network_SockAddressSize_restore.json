@@ -1,0 +1,14 @@
+[
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters\\Winsock",
+    "name": "MinSockAddrLength"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters\\Winsock",
+    "name": "MaxSockAddrLength"
+  }
+]

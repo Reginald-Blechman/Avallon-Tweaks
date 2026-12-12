@@ -1,0 +1,17 @@
+[
+  {
+    "op": "exec",
+    "program": "netsh",
+    "args": [
+      "int",
+      "teredo",
+      "set",
+      "state",
+      "enabled"
+    ],
+    "timeoutSecs": 30,
+    "expectedExitCodes": [
+      0
+    ]
+  }
+]

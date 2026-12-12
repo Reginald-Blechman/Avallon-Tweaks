@@ -1,0 +1,18 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters\\Winsock",
+    "name": "MinSockAddrLength",
+    "value": 16,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters\\Winsock",
+    "name": "MaxSockAddrLength",
+    "value": 16,
+    "type": "dword"
+  }
+]

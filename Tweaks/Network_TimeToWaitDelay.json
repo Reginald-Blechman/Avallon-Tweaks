@@ -1,0 +1,10 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
+    "name": "TcpTimedWaitDelay",
+    "value": 30,
+    "type": "dword"
+  }
+]
