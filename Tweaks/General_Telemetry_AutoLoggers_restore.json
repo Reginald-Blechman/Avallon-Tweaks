@@ -1,0 +1,305 @@
+[
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\AppModel",
+    "name": "Start"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\Cellcore",
+    "name": "Start",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\Circular Kernel Context Logger",
+    "name": "Start",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\CloudExperienceHostOobe",
+    "name": "Start",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\DataMarket",
+    "name": "Start"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\DefenderApiLogger",
+    "name": "Start"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\DefenderAuditLogger",
+    "name": "Start"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\DiagLog",
+    "name": "Start",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\HolographicDevice",
+    "name": "Start"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\iclsClient",
+    "name": "Start"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\iclsProxy",
+    "name": "Start"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\LwtNetLog",
+    "name": "Start",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\Mellanox-Kernel",
+    "name": "Start"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\Microsoft-Windows-AssignedAccess-Trace",
+    "name": "Start"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\Microsoft-Windows-Setup",
+    "name": "Start",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\NBSMBLOGGER",
+    "name": "Start"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\PEAuthLog",
+    "name": "Start"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\RdrLog",
+    "name": "Start"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\ReadyBoot",
+    "name": "Start"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\SetupPlatform",
+    "name": "Start"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\SetupPlatformTel",
+    "name": "Start"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\SocketHeciServer",
+    "name": "Start"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\SpoolerLogger",
+    "name": "Start",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\SQMLogger",
+    "name": "Start",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\TCPIPLOGGER",
+    "name": "Start"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\TileStore",
+    "name": "Start"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\Tpm",
+    "name": "Start",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\TPMProvisioningService",
+    "name": "Start"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\UBPM",
+    "name": "Start"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\WdiContextLog",
+    "name": "Start",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\WFP-IPsec Trace",
+    "name": "Start"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\WiFiDriverIHVSession",
+    "name": "Start",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\WiFiDriverIHVSessionRepro",
+    "name": "Start"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\WiFiSession",
+    "name": "Start",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\WinPhoneCritical",
+    "name": "Start"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\WUDF",
+    "name": "LogEnable"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\WUDF",
+    "name": "LogLevel"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+    "name": "DisableThirdPartySuggestions"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+    "name": "DisableWindowsConsumerFeatures"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Lsa\\Credssp",
+    "name": "DebugLogLevel"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\NetCore",
+    "name": "Start",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\RadioMgr",
+    "name": "Start",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\Microsoft-Windows-Rdp-Graphics-RdpIdd-Trace",
+    "name": "Start",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  }
+]

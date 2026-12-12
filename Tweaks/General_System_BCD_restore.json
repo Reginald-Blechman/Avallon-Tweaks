@@ -1,0 +1,50 @@
+[
+  {
+    "op": "exec",
+    "program": "bcdedit",
+    "args": [
+      "/deletevalue",
+      "useplatformclock"
+    ],
+    "timeoutSecs": 30,
+    "expectedExitCodes": [
+      0
+    ]
+  },
+  {
+    "op": "exec",
+    "program": "bcdedit",
+    "args": [
+      "/deletevalue",
+      "useplatformtick"
+    ],
+    "timeoutSecs": 30,
+    "expectedExitCodes": [
+      0
+    ]
+  },
+  {
+    "op": "exec",
+    "program": "bcdedit",
+    "args": [
+      "/deletevalue",
+      "disabledynamictick"
+    ],
+    "timeoutSecs": 30,
+    "expectedExitCodes": [
+      0
+    ]
+  },
+  {
+    "op": "exec",
+    "program": "bcdedit",
+    "args": [
+      "/deletevalue",
+      "tscsyncpolicy"
+    ],
+    "timeoutSecs": 30,
+    "expectedExitCodes": [
+      0
+    ]
+  }
+]

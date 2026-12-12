@@ -1,0 +1,17 @@
+[
+  {
+    "op": "foreach_device",
+    "class": "Win32_VideoController",
+    "filter": "PNPDeviceID LIKE 'PCI\\VEN_%'",
+    "commands": [
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{DevicePath}",
+        "name": "DisableDynamicPstate",
+        "value": 1,
+        "type": "dword"
+      }
+    ]
+  }
+]

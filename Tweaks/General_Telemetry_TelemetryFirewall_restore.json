@@ -1,0 +1,7 @@
+[
+  {
+    "op": "powershell_inline",
+    "id": "$ErrorActionPreference = 'Stop'\n$group = 'Avallon Telemetry Block'\n$wshKey = 'HKLM:\\SYSTEM\\CurrentControlSet\\Services\\SharedAccess\\Parameters\\FirewallPolicy\\RestrictedServices\\Configurable\\System'\n$wshNames = @(\n    'Avallon-DiagTrack-Out-Block',\n    'Avallon-diagsvc-Out-Block',\n    'Avallon-TroubleshootingSvc-Out-Block',\n    'Avallon-dmwappushservice-Out-Block'\n)\n$rulesKey = 'HKLM:\\SYSTEM\\CurrentControlSet\\Services\\SharedAccess\\Parameters\\FirewallPolicy\\FirewallRules'\n$marker = '|EmbedCtxt=' + $group + '|'\ntry { Remove-NetFirewallRule -Group $group -ErrorAction Stop } catch { }\nfunction Get-LeftoverRules {\n    if (-not (Test-Path -LiteralPath $rulesKey)) { return @() }\n    $k = Get-Item -LiteralPath $rulesKey\n    return @($k.GetValueNames() | Where-Object { ([string]$k.GetValue($_)).IndexOf($marker, [StringComparison]::OrdinalIgnoreCase) -ge 0 })\n}\nforeach ($n in (Get-LeftoverRules)) { Remove-ItemProperty -LiteralPath $rulesKey -Name $n -Force }\nforeach ($n in $wshNames) {\n    try { Remove-ItemProperty -LiteralPath $wshKey -Name $n -Force }\n    catch [System.Management.Automation.PSArgumentException], [System.Management.Automation.ItemNotFoundException] { }\n}",
+    "strict": true
+  }
+]

@@ -1,0 +1,472 @@
+[
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Device Metadata",
+    "name": "PreventDeviceMetadataFromNetwork"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection",
+    "name": "AllowTelemetry"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Sensor\\Overrides\\{BFA794E4-F964-4FDB-90F6-51056BFE4B44}",
+    "name": "SensorPermissionState"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\WUDF",
+    "name": "LogEnable"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\WUDF",
+    "name": "LogLevel"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+    "name": "AllowTelemetry"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+    "name": "DoNotShowFeedbackNotifications"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+    "name": "AllowCommercialDataPipeline"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+    "name": "AllowDeviceNameInTelemetry"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+    "name": "LimitEnhancedDiagnosticDataWindowsAnalytics"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+    "name": "MicrosoftEdgeDataOptIn"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Assistance\\Client\\1.0",
+    "name": "NoActiveHelp"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat",
+    "name": "DisableInventory"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat",
+    "name": "AITEnable"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat",
+    "name": "DisableUAR"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\TabletPC",
+    "name": "PreventHandwritingDataSharing"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\TabletPC",
+    "name": "DoSvc"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\LocationAndSensors",
+    "name": "DisableLocation"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\LocationAndSensors",
+    "name": "DisableLocationScripting"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\LocationAndSensors",
+    "name": "DisableSensors"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\LocationAndSensors",
+    "name": "DisableWindowsLocationProvider"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\DeviceHealthAttestationService",
+    "name": "DisableSendGenericDriverNotFoundToWER"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DeviceInstall\\Settings",
+    "name": "DisableSendGenericDriverNotFoundToWER"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\DriverDatabase\\Policies\\Settings",
+    "name": "DisableSendGenericDriverNotFoundToWER"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+    "name": "PublishUserActivities"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+    "name": "EnableActivityFeed"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+    "name": "UploadUserActivities"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\SQMClient\\Windows",
+    "name": "CEIPEnable"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\SQMClient\\Reliability",
+    "name": "CEIPEnable"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\SQMClient\\Reliability",
+    "name": "SqmLoggerRunning"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\SQMClient\\Windows",
+    "name": "CEIPEnable"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\SQMClient\\Windows",
+    "name": "DisableOptinExperience"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\SQMClient\\Windows",
+    "name": "SqmLoggerRunning"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\SQMClient\\IE",
+    "name": "SqmLoggerRunning"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\HandwritingErrorReports",
+    "name": "PreventHandwritingErrorReports"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\FileHistory",
+    "name": "Disabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\Explorer",
+    "name": "NoUseStoreOpenWith"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+    "name": "DisableSoftLanding"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Peernet",
+    "name": "Disabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\DeliveryOptimization\\Config",
+    "name": "DODownloadMode"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\PolicyManager\\default\\WiFi\\AllowWiFiHotSpotReporting",
+    "name": "value"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo",
+    "name": "Enabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\AdvertisingInfo",
+    "name": "DisabledByGroupPolicy"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\MRT",
+    "name": "DontOfferThroughWUAU"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Biometrics",
+    "name": "Enabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\dmwappushservice",
+    "name": "Start"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\InputPersonalization",
+    "name": "RestrictImplicitInkCollection"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\InputPersonalization",
+    "name": "RestrictImplicitTextCollection"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Sensor\\Permissions\\{BFA794E4-F964-4FDB-90F6-51056BFE4B44}",
+    "name": "SensorPermissionState"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Siuf\\Rules",
+    "name": "NumberOfSIUFInPeriod"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Siuf\\Rules",
+    "name": "PeriodInNanoSeconds"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Assistance\\Client\\1.0",
+    "name": "NoExplicitFeedback"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\MediaPlayer\\Preferences",
+    "name": "UsageTracking"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\InputPersonalization\\TrainedDataStore",
+    "name": "HarvestContacts"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "Control Panel\\International\\User Profile",
+    "name": "HttpAcceptLanguageOptOut"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "Software\\Policies\\Microsoft\\Windows\\DataCollection",
+    "name": "AllowTelemetry",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+    "name": "DisableTelemetryOptInSettingsUx",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+    "name": "DisableTelemetryOptInChangeNotification",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+    "name": "LimitDiagnosticLogCollection",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+    "name": "LimitDumpCollection",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+    "name": "AllowDeviceNameInDiagnosticData",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+    "name": "DisableEnterpriseAuthProxy",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+    "name": "DisableOneSettingsDownloads",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection",
+    "name": "CommercialDataOptIn",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Diagnostics\\DiagTrack\\EventTranscriptKey",
+    "name": "EnableEventTranscript",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\LanmanServer",
+    "name": "ParseFailureTelemetryEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "Software\\Policies\\Microsoft\\Messenger\\Client",
+    "name": "CEIP",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\OOBE",
+    "name": "DisablePrivacyExperience",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\AppV\\CEIP",
+    "name": "CEIPEnable",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management",
+    "name": "DisableCacheTelemetry",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Power",
+    "name": "FxAccountingTelemetryDisabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Power",
+    "name": "ThermalTelemetryVerbosity",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\StorPort",
+    "name": "TelemetryPerformanceEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\StorPort",
+    "name": "TelemetryErrorDataEnabled",
+    "strict": true
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\StorPort",
+    "name": "TelemetryDeviceHealthEnabled",
+    "strict": true
+  }
+]

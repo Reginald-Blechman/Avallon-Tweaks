@@ -1,0 +1,7 @@
+[
+  {
+    "op": "powershell_inline",
+    "id": "$ErrorActionPreference = 'Stop'\n# Memory compression and SysMain are turned off only on 32 GB or more of DDR5 (SMBIOS type 34) or\n# LPDDR5 (35). Less RAM, DDR4 and older, or memory that does not report its type keeps both on.\n$modules = @(Get-CimInstance -ClassName Win32_PhysicalMemory -ErrorAction SilentlyContinue)\n$total = [uint64]0\nforeach ($m in $modules) { $total += [uint64]$m.Capacity }\n$allDdr5 = ($modules.Count -gt 0) -and (@($modules | Where-Object { $_.SMBIOSMemoryType -notin 34, 35 }).Count -eq 0)\nif (($total -ge 32GB) -and $allDdr5) {\n    try { Disable-MMAgent -MemoryCompression -ErrorAction Stop } catch { }\n    if (Get-Service -Name 'SysMain' -ErrorAction SilentlyContinue) {\n        try { Stop-Service -Name 'SysMain' -Force -NoWait -ErrorAction Stop } catch { }\n        Set-Service -Name 'SysMain' -StartupType Disabled -ErrorAction Stop\n    }\n} else {\n    Set-Service -Name 'SysMain' -StartupType Automatic -ErrorAction Stop\n    Start-Service -Name 'SysMain' -ErrorAction Stop\n    Enable-MMAgent -MemoryCompression -ErrorAction Stop\n}",
+    "strict": true
+  }
+]

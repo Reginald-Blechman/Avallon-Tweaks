@@ -1,0 +1,282 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\DXGKrnl",
+    "name": "MonitorLatencyTolerance",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\DXGKrnl",
+    "name": "MonitorRefreshLatencyTolerance",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Power",
+    "name": "ExitLatency",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Power",
+    "name": "ExitLatencyCheckEnabled",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Power",
+    "name": "Latency",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Power",
+    "name": "LatencyToleranceDefault",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Power",
+    "name": "LatencyToleranceFSVP",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Power",
+    "name": "LatencyTolerancePerfOverride",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Power",
+    "name": "LatencyToleranceScreenOffIR",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Power",
+    "name": "LatencyToleranceVSyncEnabled",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Power",
+    "name": "RtlCapabilityCheckLatency",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "DefaultD3TransitionLatencyActivelyUsed",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "DefaultD3TransitionLatencyIdleLongTime",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "DefaultD3TransitionLatencyIdleMonitorOff",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "DefaultD3TransitionLatencyIdleNoContext",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "DefaultD3TransitionLatencyIdleShortTime",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "DefaultD3TransitionLatencyIdleVeryLongTime",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "DefaultLatencyToleranceIdle0",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "DefaultLatencyToleranceIdle0MonitorOff",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "DefaultLatencyToleranceIdle1",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "DefaultLatencyToleranceIdle1MonitorOff",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "DefaultLatencyToleranceMemory",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "DefaultLatencyToleranceNoContext",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "DefaultLatencyToleranceNoContextMonitorOff",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "DefaultLatencyToleranceOther",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "DefaultLatencyToleranceTimerPeriod",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "DefaultMemoryRefreshLatencyToleranceActivelyUsed",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "DefaultMemoryRefreshLatencyToleranceMonitorOff",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "DefaultMemoryRefreshLatencyToleranceNoContext",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "Latency",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "MaxIAverageGraphicsLatencyInOneBucket",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "MiracastPerfTrackGraphicsLatency",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "MonitorLatencyTolerance",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "MonitorRefreshLatencyTolerance",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers\\Power",
+    "name": "TransitionLatency",
+    "value": 1,
+    "type": "dword"
+  }
+]

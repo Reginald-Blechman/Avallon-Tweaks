@@ -1,0 +1,59 @@
+[
+  {
+    "op": "service_stop",
+    "name": "DiagTrack"
+  },
+  {
+    "op": "service_config",
+    "name": "DiagTrack",
+    "startType": "disabled"
+  },
+  {
+    "op": "service_stop",
+    "name": "dmwappushservice"
+  },
+  {
+    "op": "service_config",
+    "name": "dmwappushservice",
+    "startType": "disabled"
+  },
+  {
+    "op": "service_stop",
+    "name": "diagnosticshub.standardcollector.service"
+  },
+  {
+    "op": "service_config",
+    "name": "diagnosticshub.standardcollector.service",
+    "startType": "disabled"
+  },
+  {
+    "op": "service_stop",
+    "name": "hpatchmon"
+  },
+  {
+    "op": "registry_enum_subkeys",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services",
+    "filter": "(?i)^hpatchmon(_[0-9a-f]{4,8})?$",
+    "commands": [
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "Start",
+        "value": 4,
+        "type": "dword",
+        "strict": true
+      }
+    ]
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\WMI\\Autologger\\Diagtrack-Listener",
+    "name": "Start",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  }
+]

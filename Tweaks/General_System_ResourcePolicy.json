@@ -1,0 +1,322 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\HardCap0",
+    "name": "CapPercentage",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\HardCap0",
+    "name": "SchedulingType",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Paused",
+    "name": "CapPercentage",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Paused",
+    "name": "SchedulingType",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\SoftCapFull",
+    "name": "CapPercentage",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\SoftCapFull",
+    "name": "SchedulingType",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\SoftCapLow",
+    "name": "CapPercentage",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\SoftCapLow",
+    "name": "SchedulingType",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\BackgroundDefault",
+    "name": "IsLowPriority",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Frozen",
+    "name": "IsLowPriority",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\FrozenDNCS",
+    "name": "IsLowPriority",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\FrozenDNK",
+    "name": "IsLowPriority",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\FrozenPPLE",
+    "name": "IsLowPriority",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Paused",
+    "name": "IsLowPriority",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\PausedDNK",
+    "name": "IsLowPriority",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Pausing",
+    "name": "IsLowPriority",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\PrelaunchForeground",
+    "name": "IsLowPriority",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\ThrottleGPUInterference",
+    "name": "IsLowPriority",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Critical",
+    "name": "BasePriority",
+    "value": 82,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Critical",
+    "name": "OverTargetPriority",
+    "value": 50,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\CriticalNoUi",
+    "name": "BasePriority",
+    "value": 82,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\CriticalNoUi",
+    "name": "OverTargetPriority",
+    "value": 50,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\EmptyHostPPLE",
+    "name": "BasePriority",
+    "value": 82,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\EmptyHostPPLE",
+    "name": "OverTargetPriority",
+    "value": 50,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\High",
+    "name": "BasePriority",
+    "value": 82,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\High",
+    "name": "OverTargetPriority",
+    "value": 50,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Low",
+    "name": "BasePriority",
+    "value": 82,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Low",
+    "name": "OverTargetPriority",
+    "value": 50,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Lowest",
+    "name": "BasePriority",
+    "value": 82,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Lowest",
+    "name": "OverTargetPriority",
+    "value": 50,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Medium",
+    "name": "BasePriority",
+    "value": 82,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Medium",
+    "name": "OverTargetPriority",
+    "value": 50,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\MediumHigh",
+    "name": "BasePriority",
+    "value": 82,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\MediumHigh",
+    "name": "OverTargetPriority",
+    "value": 50,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\StartHost",
+    "name": "BasePriority",
+    "value": 82,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\StartHost",
+    "name": "OverTargetPriority",
+    "value": 50,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\VeryHigh",
+    "name": "BasePriority",
+    "value": 82,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\VeryHigh",
+    "name": "OverTargetPriority",
+    "value": 50,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\VeryLow",
+    "name": "BasePriority",
+    "value": 82,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\VeryLow",
+    "name": "OverTargetPriority",
+    "value": 50,
+    "type": "dword"
+  }
+]

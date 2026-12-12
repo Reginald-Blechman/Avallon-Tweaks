@@ -1,0 +1,32 @@
+[
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SYSTEM\\GameConfigStore",
+    "name": "GameDVR_DSEBehavior"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SYSTEM\\GameConfigStore",
+    "name": "GameDVR_FSEBehaviorMode"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SYSTEM\\GameConfigStore",
+    "name": "GameDVR_EFSEFeatureFlags"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SYSTEM\\GameConfigStore",
+    "name": "GameDVR_DXGIHonorFSEWindowsCompatible"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SYSTEM\\GameConfigStore",
+    "name": "GameDVR_HonorUserFSEBehaviorMode"
+  }
+]

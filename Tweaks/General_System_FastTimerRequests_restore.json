@@ -1,0 +1,20 @@
+[
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\kernel",
+    "name": "GlobalTimerResolutionRequests"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\kernel",
+    "name": "EnableTickAccumulationFromAccountingPeriods"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\kernel",
+    "name": "EnablePerCpuClockTickScheduling"
+  }
+]

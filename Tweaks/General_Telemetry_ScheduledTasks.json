@@ -1,0 +1,242 @@
+[
+  {
+    "op": "scheduled_task_stop",
+    "path": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\",
+    "name": "Consolidator"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\",
+    "name": "Consolidator"
+  },
+  {
+    "op": "scheduled_task_stop",
+    "path": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\",
+    "name": "BthSQM"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\",
+    "name": "BthSQM"
+  },
+  {
+    "op": "scheduled_task_stop",
+    "path": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\",
+    "name": "KernelCeipTask"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\",
+    "name": "KernelCeipTask"
+  },
+  {
+    "op": "scheduled_task_stop",
+    "path": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\",
+    "name": "UsbCeip"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\",
+    "name": "UsbCeip"
+  },
+  {
+    "op": "scheduled_task_stop",
+    "path": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\",
+    "name": "Uploader"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\",
+    "name": "Uploader"
+  },
+  {
+    "op": "scheduled_task_stop",
+    "path": "\\Microsoft\\Windows\\Application Experience\\",
+    "name": "Microsoft Compatibility Appraiser"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\Application Experience\\",
+    "name": "Microsoft Compatibility Appraiser"
+  },
+  {
+    "op": "scheduled_task_stop",
+    "path": "\\Microsoft\\Windows\\Application Experience\\",
+    "name": "ProgramDataUpdater"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\Application Experience\\",
+    "name": "ProgramDataUpdater"
+  },
+  {
+    "op": "scheduled_task_stop",
+    "path": "\\Microsoft\\Windows\\Application Experience\\",
+    "name": "StartupAppTask"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\Application Experience\\",
+    "name": "StartupAppTask"
+  },
+  {
+    "op": "scheduled_task_stop",
+    "path": "\\Microsoft\\Windows\\DiskDiagnostic\\",
+    "name": "Microsoft-Windows-DiskDiagnosticDataCollector"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\DiskDiagnostic\\",
+    "name": "Microsoft-Windows-DiskDiagnosticDataCollector"
+  },
+  {
+    "op": "scheduled_task_stop",
+    "path": "\\Microsoft\\Windows\\DiskDiagnostic\\",
+    "name": "Microsoft-Windows-DiskDiagnosticResolver"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\DiskDiagnostic\\",
+    "name": "Microsoft-Windows-DiskDiagnosticResolver"
+  },
+  {
+    "op": "scheduled_task_stop",
+    "path": "\\Microsoft\\Windows\\Power Efficiency Diagnostics\\",
+    "name": "AnalyzeSystem"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\Power Efficiency Diagnostics\\",
+    "name": "AnalyzeSystem"
+  },
+  {
+    "op": "scheduled_task_stop",
+    "path": "\\Microsoft\\Windows\\Shell\\",
+    "name": "FamilySafetyMonitor"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\Shell\\",
+    "name": "FamilySafetyMonitor"
+  },
+  {
+    "op": "scheduled_task_stop",
+    "path": "\\Microsoft\\Windows\\Shell\\",
+    "name": "FamilySafetyRefresh"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\Shell\\",
+    "name": "FamilySafetyRefresh"
+  },
+  {
+    "op": "scheduled_task_stop",
+    "path": "\\Microsoft\\Windows\\Shell\\",
+    "name": "FamilySafetyUpload"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\Shell\\",
+    "name": "FamilySafetyUpload"
+  },
+  {
+    "op": "scheduled_task_stop",
+    "path": "\\Microsoft\\Windows\\Autochk\\",
+    "name": "Proxy"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\Autochk\\",
+    "name": "Proxy"
+  },
+  {
+    "op": "scheduled_task_stop",
+    "path": "\\Microsoft\\Windows\\Maintenance\\",
+    "name": "WinSAT"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\Maintenance\\",
+    "name": "WinSAT"
+  },
+  {
+    "op": "scheduled_task_stop",
+    "path": "\\Microsoft\\Windows\\Application Experience\\",
+    "name": "AitAgent"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\Application Experience\\",
+    "name": "AitAgent"
+  },
+  {
+    "op": "scheduled_task_stop",
+    "path": "\\Microsoft\\Windows\\Windows Error Reporting\\",
+    "name": "QueueReporting"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\Windows Error Reporting\\",
+    "name": "QueueReporting"
+  },
+  {
+    "op": "scheduled_task_stop",
+    "path": "\\Microsoft\\Windows\\CloudExperienceHost\\",
+    "name": "CreateObjectTask"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\CloudExperienceHost\\",
+    "name": "CreateObjectTask"
+  },
+  {
+    "op": "scheduled_task_stop",
+    "path": "\\Microsoft\\Windows\\DiskFootprint\\",
+    "name": "Diagnostics"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\DiskFootprint\\",
+    "name": "Diagnostics"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\Windows Defender\\",
+    "name": "Windows Defender Cache Maintenance"
+  },
+  {
+    "op": "scheduled_task_delete",
+    "path": "\\Microsoft\\Windows\\Windows Defender\\",
+    "name": "Windows Defender Cache Maintenance"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\Windows Defender\\",
+    "name": "Windows Defender Cleanup"
+  },
+  {
+    "op": "scheduled_task_delete",
+    "path": "\\Microsoft\\Windows\\Windows Defender\\",
+    "name": "Windows Defender Cleanup"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\Windows Defender\\",
+    "name": "Windows Defender Scheduled Scan"
+  },
+  {
+    "op": "scheduled_task_delete",
+    "path": "\\Microsoft\\Windows\\Windows Defender\\",
+    "name": "Windows Defender Scheduled Scan"
+  },
+  {
+    "op": "scheduled_task_disable",
+    "path": "\\Microsoft\\Windows\\Windows Defender\\",
+    "name": "Windows Defender Verification"
+  },
+  {
+    "op": "scheduled_task_delete",
+    "path": "\\Microsoft\\Windows\\Windows Defender\\",
+    "name": "Windows Defender Verification"
+  }
+]

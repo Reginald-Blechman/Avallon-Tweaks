@@ -1,0 +1,10 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Power",
+    "name": "HiberbootEnabled",
+    "value": 1,
+    "type": "dword"
+  }
+]

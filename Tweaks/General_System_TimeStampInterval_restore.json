@@ -1,0 +1,14 @@
+[
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Reliability",
+    "name": "TimeStampInterval"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Reliability",
+    "name": "IoPriority"
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\GameBar",
+    "name": "AllowAutoGameMode"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\GameBar",
+    "name": "AutoGameModeEnabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\GameDVR",
+    "name": "AppCaptureEnabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\WindowsRuntime\\ActivatableClassId\\Windows.Gaming.GameBar.PresenceServer.Internal.PresenceWriter",
+    "name": "ActivationType"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\Windows\\CurrentVersion\\GameDVR",
+    "name": "HistoricalCaptureEnabled",
+    "strict": true
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\ScriptedDiagnosticsProvider\\Policy",
+    "name": "DisableQueryRemoteServer",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows\\Troubleshooting\\AllowRecommendations",
+    "name": "TroubleshootingAllowRecommendations",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows NT\\Reliability",
+    "name": "TimeStampEnabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "Software\\Policies\\Microsoft\\Windows NT\\Reliability",
+    "name": "SnapShot",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WDI\\{acfd1ca6-18b6-4ccf-9c07-580cdb6eded4}",
+    "name": "ScenarioExecutionEnabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WDI\\{081D3213-48AA-4533-9284-D98F01BDC8E6}",
+    "name": "ScenarioExecutionEnabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WDI\\{659F08FB-2FAB-42a7-BD4F-566CFA528769}",
+    "name": "ScenarioExecutionEnabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WDI\\{88D69CE1-577A-4dd9-87AE-AD36D3CD9643}",
+    "name": "ScenarioExecutionEnabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WDI\\{D113E4AA-2D07-41b1-8D9B-C065194A791D}",
+    "name": "ScenarioExecutionEnabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\WDI\\{affc81e2-612a-4f70-6fb2-916ff5c7e3f8}",
+    "name": "ScenarioExecutionEnabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows\\ScriptedDiagnosticsProvider\\Policy",
+    "name": "EnableQueryRemoteServer",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "SOFTWARE\\Microsoft\\DirectX\\UserGpuPreferences",
+    "name": "DirectXUserGlobalSettings",
+    "value": "VRROptimizeEnable=0;SwapEffectUpgradeEnable=1;",
+    "type": "string"
+  }
+]

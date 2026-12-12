@@ -1,0 +1,42 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\FileSystem",
+    "name": "NtfsMemoryUsage",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\FileSystem",
+    "name": "NtfsMftZoneReservation",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\FileSystem",
+    "name": "NtfsDisableLastAccessUpdate",
+    "value": 2,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\FileSystem",
+    "name": "DisableDeleteNotification",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\FileSystem",
+    "name": "NtfsEncryptPagingFile",
+    "value": 0,
+    "type": "dword"
+  }
+]

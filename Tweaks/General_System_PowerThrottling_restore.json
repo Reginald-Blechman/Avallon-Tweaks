@@ -1,0 +1,32 @@
+[
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Power",
+    "name": "PlatformAoAcOverride"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Power",
+    "name": "EnergyEstimationEnabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Power",
+    "name": "EventProcessorEnabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Power",
+    "name": "CsEnabled"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Power\\PowerThrottling",
+    "name": "PowerThrottlingOff"
+  }
+]

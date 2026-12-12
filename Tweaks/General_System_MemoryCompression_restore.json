@@ -1,0 +1,7 @@
+[
+  {
+    "op": "powershell_inline",
+    "id": "$ErrorActionPreference = 'Stop'\nSet-Service -Name 'SysMain' -StartupType Automatic -ErrorAction Stop\nStart-Service -Name 'SysMain' -ErrorAction Stop\nEnable-MMAgent -MemoryCompression -ErrorAction Stop",
+    "strict": true
+  }
+]

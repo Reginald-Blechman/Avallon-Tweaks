@@ -1,0 +1,242 @@
+[
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\HardCap0",
+    "name": "CapPercentage"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\HardCap0",
+    "name": "SchedulingType"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Paused",
+    "name": "CapPercentage"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Paused",
+    "name": "SchedulingType"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\SoftCapFull",
+    "name": "CapPercentage"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\SoftCapFull",
+    "name": "SchedulingType"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\SoftCapLow",
+    "name": "CapPercentage"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\SoftCapLow",
+    "name": "SchedulingType"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\BackgroundDefault",
+    "name": "IsLowPriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Frozen",
+    "name": "IsLowPriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\FrozenDNCS",
+    "name": "IsLowPriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\FrozenDNK",
+    "name": "IsLowPriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\FrozenPPLE",
+    "name": "IsLowPriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Paused",
+    "name": "IsLowPriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\PausedDNK",
+    "name": "IsLowPriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Pausing",
+    "name": "IsLowPriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\PrelaunchForeground",
+    "name": "IsLowPriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\ThrottleGPUInterference",
+    "name": "IsLowPriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Critical",
+    "name": "BasePriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Critical",
+    "name": "OverTargetPriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\CriticalNoUi",
+    "name": "BasePriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\CriticalNoUi",
+    "name": "OverTargetPriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\EmptyHostPPLE",
+    "name": "BasePriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\EmptyHostPPLE",
+    "name": "OverTargetPriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\High",
+    "name": "BasePriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\High",
+    "name": "OverTargetPriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Low",
+    "name": "BasePriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Low",
+    "name": "OverTargetPriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Lowest",
+    "name": "BasePriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Lowest",
+    "name": "OverTargetPriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Medium",
+    "name": "BasePriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\Medium",
+    "name": "OverTargetPriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\MediumHigh",
+    "name": "BasePriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\MediumHigh",
+    "name": "OverTargetPriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\StartHost",
+    "name": "BasePriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\StartHost",
+    "name": "OverTargetPriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\VeryHigh",
+    "name": "BasePriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\VeryHigh",
+    "name": "OverTargetPriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\VeryLow",
+    "name": "BasePriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\ResourcePolicyStore\\ResourceSets\\Policies\\VeryLow",
+    "name": "OverTargetPriority"
+  }
+]

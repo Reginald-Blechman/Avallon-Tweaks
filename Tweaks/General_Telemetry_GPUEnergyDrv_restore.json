@@ -1,0 +1,18 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\GpuEnergyDrv",
+    "name": "Start",
+    "value": 3,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\GpuEnergyDr",
+    "name": "Start",
+    "value": 3,
+    "type": "dword"
+  }
+]

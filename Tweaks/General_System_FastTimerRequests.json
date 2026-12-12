@@ -1,0 +1,26 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\kernel",
+    "name": "GlobalTimerResolutionRequests",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\kernel",
+    "name": "EnableTickAccumulationFromAccountingPeriods",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\kernel",
+    "name": "EnablePerCpuClockTickScheduling",
+    "value": 1,
+    "type": "dword"
+  }
+]

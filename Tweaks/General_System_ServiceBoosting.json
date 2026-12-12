@@ -1,0 +1,18 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\I\\O System",
+    "name": "PassiveIntRealTimeWorkerPriority",
+    "value": 18,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\KernelVelocity",
+    "name": "DisableFGBoostDecay",
+    "value": 1,
+    "type": "dword"
+  }
+]

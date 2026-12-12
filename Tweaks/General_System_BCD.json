@@ -1,0 +1,54 @@
+[
+  {
+    "op": "exec",
+    "program": "bcdedit",
+    "args": [
+      "/set",
+      "useplatformclock",
+      "No"
+    ],
+    "timeoutSecs": 30,
+    "expectedExitCodes": [
+      0
+    ]
+  },
+  {
+    "op": "exec",
+    "program": "bcdedit",
+    "args": [
+      "/set",
+      "useplatformtick",
+      "No"
+    ],
+    "timeoutSecs": 30,
+    "expectedExitCodes": [
+      0
+    ]
+  },
+  {
+    "op": "exec",
+    "program": "bcdedit",
+    "args": [
+      "/set",
+      "disabledynamictick",
+      "Yes"
+    ],
+    "timeoutSecs": 30,
+    "expectedExitCodes": [
+      0
+    ]
+  },
+  {
+    "op": "exec",
+    "program": "bcdedit",
+    "args": [
+      "/set",
+      "tscsyncpolicy",
+      "Enhanced"
+    ],
+    "timeoutSecs": 30,
+    "expectedExitCodes": [
+      0
+    ]
+  }
+]

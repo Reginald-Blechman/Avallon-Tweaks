@@ -1,0 +1,18 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Reliability",
+    "name": "TimeStampInterval",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Reliability",
+    "name": "IoPriority",
+    "value": 3,
+    "type": "dword"
+  }
+]

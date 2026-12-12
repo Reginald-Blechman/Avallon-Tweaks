@@ -1,0 +1,7 @@
+[
+  {
+    "op": "powershell_inline",
+    "id": "$ErrorActionPreference = 'Stop'\n$ids = @(\n    62240780,\n    46619189,\n    57785534,\n    58226163,\n    60725670,\n    60987600,\n    61831596,\n    62431354,\n    49140016,\n    63012033,\n    61293947,\n    60824047,\n    63663403,\n    57929131,\n    36722739,\n    36230643,\n    37623514,\n    45027619,\n    45875311,\n    28969680,\n    11355840,\n    6258161,\n    59979530,\n    42167512,\n    6284670,\n    13867745,\n    54352695,\n    11545976,\n    12908183,\n    41170532,\n    45276856,\n    11184157,\n    57512414,\n    60941424,\n    16257538,\n    15932089,\n    13973807,\n    58419385,\n    60240051,\n    58264966,\n    47921515,\n    47526873\n)\n$builds = @(\n    26100,\n    26200\n)\n$build = [int](Get-ItemProperty -LiteralPath 'HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion').CurrentBuild\nif ($builds -notcontains $build) { throw \"feature flags are not supported on Windows build $build\" }\n$root = 'HKLM:\\SYSTEM\\CurrentControlSet\\Control\\FeatureManagement\\Overrides\\8'\nforeach ($id in $ids) {\n    $k = \"$root\\$id\"\n    if (-not (Test-Path -LiteralPath $k)) { New-Item -Path $k -Force | Out-Null }\n    New-ItemProperty -LiteralPath $k -Name 'EnabledState' -Value 1 -PropertyType DWord -Force | Out-Null\n    New-ItemProperty -LiteralPath $k -Name 'EnabledStateOptions' -Value 0 -PropertyType DWord -Force | Out-Null\n}",
+    "strict": true
+  }
+]

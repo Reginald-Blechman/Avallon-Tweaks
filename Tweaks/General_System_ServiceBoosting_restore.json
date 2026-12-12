@@ -1,0 +1,14 @@
+[
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\I\\O System",
+    "name": "PassiveIntRealTimeWorkerPriority"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\KernelVelocity",
+    "name": "DisableFGBoostDecay"
+  }
+]

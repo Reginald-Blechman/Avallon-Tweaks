@@ -1,0 +1,6 @@
+[
+  {
+    "id": "# Define variables\n$url = \"https://github.com/ancel1x/Ancels-Performance-Batch/raw/main/bin/Ancels_Experimental_Power_Plan.pow\"\n$outputPath = \"C:\\Avallons Power Plan.pow\"\n$planGuid = \"22222222-2222-2222-2222-222222222222\"\n\n# Delete the power plan if it already exists (clean reinstall)\n$existing = powercfg -list | Select-String $planGuid\nif ($existing) {\n    powercfg -delete $planGuid\n}\n\n# Download the power plan file\nInvoke-WebRequest -Uri $url -OutFile $outputPath\n\n# Import the power plan with the specific GUID\npowercfg -import $outputPath $planGuid\n\n# Rename with correct display name and description\npowercfg -changename $planGuid \"Avallon's Power Plan\" \"Avallon's custom power plan from Avallon Tweaking Utility\"\n\n# Set the imported plan as the active power scheme\npowercfg -setactive $planGuid\n\n# Delete the .pow file directly via cmd\ncmd /c \"del /f /q `\"C:\\Avallons Power Plan.pow`\"\"",
+    "op": "powershell_inline"
+  }
+]

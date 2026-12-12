@@ -1,0 +1,10 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\FileSystem",
+    "name": "MaximumTunnelEntries",
+    "value": 0,
+    "type": "dword"
+  }
+]

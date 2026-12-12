@@ -1,0 +1,18 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers",
+    "name": "DpiMapIommuContiguous",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\nvlddmkm",
+    "name": "EnableIoMmu",
+    "value": 0,
+    "type": "dword"
+  }
+]

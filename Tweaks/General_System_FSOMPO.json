@@ -1,0 +1,48 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "System\\GameConfigStore",
+    "name": "GameDVR_DSEBehavior",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "System\\GameConfigStore",
+    "name": "GameDVR_FSEBehaviorMode",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "System\\GameConfigStore",
+    "name": "GameDVR_EFSEFeatureFlags",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "System\\GameConfigStore",
+    "name": "GameDVR_DXGIHonorFSEWindowsCompatible",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "System\\GameConfigStore",
+    "name": "GameDVR_HonorUserFSEBehaviorMode",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_delete",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Microsoft\\Windows\\Dwm",
+    "name": "OverlayTestMode"
+  }
+]

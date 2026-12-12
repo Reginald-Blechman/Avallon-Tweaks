@@ -1,0 +1,10 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\pci\\Parameters",
+    "name": "ASPMOptOut",
+    "value": 1,
+    "type": "dword"
+  }
+]

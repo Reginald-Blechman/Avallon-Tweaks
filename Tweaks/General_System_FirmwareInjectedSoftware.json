@@ -1,0 +1,11 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager",
+    "name": "DisableWpbtExecution",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  }
+]

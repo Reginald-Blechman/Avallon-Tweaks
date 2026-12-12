@@ -1,0 +1,30 @@
+[
+  {
+    "op": "exec",
+    "program": "powercfg",
+    "args": [
+      "/h",
+      "off"
+    ],
+    "timeoutSecs": 30,
+    "expectedExitCodes": [
+      0
+    ]
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Power",
+    "name": "HibernateEnabled",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Power",
+    "name": "SleepReliabilityDetailedDiagnostics",
+    "value": 0,
+    "type": "dword"
+  }
+]

@@ -1,0 +1,6 @@
+[
+  {
+    "op": "powershell_inline",
+    "id": "Enable-MMAgent -PageCombining\n$path = \"HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management\"\nRemove-ItemProperty -Path $path -Name \"DisablePageCombining\" -Force -ErrorAction SilentlyContinue"
+  }
+]

@@ -1,0 +1,153 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Environment",
+    "name": "POWERSHELL_TELEMETRY_OPTOUT",
+    "value": "1",
+    "type": "string",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Environment",
+    "name": "DOTNET_CLI_TELEMETRY_OPTOUT",
+    "value": "1",
+    "type": "string",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Features",
+    "name": "DisableCoreService1DSTelemetry",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Features",
+    "name": "DisableCoreServiceECSIntegration",
+    "value": 1,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Policies\\Microsoft\\office\\16.0\\common\\clienttelemetry",
+    "name": "SendTelemetry",
+    "value": 3,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Policies\\Microsoft\\office\\common\\clienttelemetry",
+    "name": "DisableTelemetry",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\NVDisplay.ContainerLocalSystem\\Parameters\\LocalSystem\\_DisplayDriverRAS",
+    "name": "DisableLoad",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\NVDisplay.ContainerLocalSystem\\Parameters\\Session\\_NvGSTPlugin",
+    "name": "DisableLoad",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Environment",
+    "name": "ELECTRON_ENABLE_STACK_DUMPING",
+    "value": "true",
+    "type": "string",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Environment",
+    "name": "POWERSHELL_UPDATECHECK",
+    "value": "Off",
+    "type": "string",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Environment",
+    "name": "DOTNET_NOLOGO",
+    "value": "1",
+    "type": "string",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\VSCode",
+    "name": "TelemetryLevel",
+    "value": "off",
+    "type": "string",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\VSCode",
+    "name": "EnableFeedback",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\VSCode",
+    "name": "CopilotOtelEnabled",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SOFTWARE\\Policies\\Microsoft\\VisualStudio\\SQM",
+    "name": "OptIn",
+    "value": 0,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKCU",
+    "path": "Software\\Microsoft\\VisualStudio\\Telemetry",
+    "name": "TurnOffSwitch",
+    "value": 1,
+    "type": "dword",
+    "strict": true
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Environment",
+    "name": "VSCMD_SKIP_SENDTELEMETRY",
+    "value": "1",
+    "type": "string",
+    "strict": true
+  }
+]
