@@ -1,0 +1,6 @@
+[
+  {
+    "op": "powershell_inline",
+    "id": "$adapters = Get-ItemProperty -Path \"HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Class\\{4D36E972-E325-11CE-BFC1-08002bE10318}\\*\" | Where-Object { $_.PSChildName -match '^\\d{4}$' -and $_.\"*SpeedDuplex\" -ne $null }\r\n\r\nforeach ($adapter in $adapters) {\r\n    $path = $adapter.PSPath\r\n    $interruptSettings = @{\r\n        \"TxIntDelay\"    = \"0\"\r\n        \"TxAbsIntDelay\" = \"0\"\r\n        \"RxIntDelay\"    = \"0\"\r\n        \"RxAbsIntDelay\" = \"0\"\r\n    }\r\n\r\n    foreach ($name in $interruptSettings.Keys) {\r\n        New-ItemProperty -Path $path -Name $name -Value $interruptSettings[$name] -PropertyType String -Force | Out-Null\r\n    }\r\n}"
+  }
+]

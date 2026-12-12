@@ -1,0 +1,10 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\LanmanServer\\Parameters",
+    "name": "EnableOplocks",
+    "value": 0,
+    "type": "dword"
+  }
+]

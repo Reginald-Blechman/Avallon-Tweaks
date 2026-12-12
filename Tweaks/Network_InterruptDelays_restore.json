@@ -1,0 +1,34 @@
+[
+  {
+    "op": "registry_enum_subkeys",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Class\\{4D36E972-E325-11CE-BFC1-08002bE10318}\\",
+    "filter": "^\\d{4}$",
+    "commands": [
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "TxIntDelay"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "TxAbsIntDelay"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "RxIntDelay"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "RxAbsIntDelay"
+      }
+    ]
+  }
+]

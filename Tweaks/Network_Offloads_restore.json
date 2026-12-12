@@ -1,0 +1,70 @@
+[
+  {
+    "op": "registry_enum_subkeys",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Class\\{4D36E972-E325-11CE-BFC1-08002bE10318}\\",
+    "filter": "^\\d{4}$",
+    "commands": [
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "IPChecksumOffloadIPv4"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "LsoV1IPv4"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "LsoV2IPv4"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "LsoV2IPv6"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "PMARPOffload"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "PMNSOffload"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "TCPChecksumOffloadIPv4"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "TCPChecksumOffloadIPv6"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "UDPChecksumOffloadIPv4"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "UDPChecksumOffloadIPv6"
+      }
+    ]
+  }
+]

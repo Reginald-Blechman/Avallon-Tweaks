@@ -1,0 +1,8 @@
+[
+  {
+    "op": "net_ip_interface_set",
+    "interfaceAlias": "Ethernet",
+    "addressFamily": "IPv4",
+    "nlMtu": 1500
+  }
+]

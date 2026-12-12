@@ -1,0 +1,6 @@
+[
+  {
+    "op": "powershell_inline",
+    "id": "# Release and Renew IP Address\r\nGet-NetAdapter | Where-Object { $_.Status -eq \"Up\" } | ForEach-Object {\r\n    ipconfig /release $_.Name\r\n    ipconfig /renew $_.Name\r\n}\r\n\r\n# Flush DNS Cache\r\nClear-DnsClientCache\r\n\r\n# Reset IP Stacks (IPv4 and IPv6)\r\nnetsh int ip reset\r\nnetsh int ipv4 reset\r\nnetsh int ipv6 reset\r\n\r\n# Reset TCP and Winsock\r\nnetsh int tcp reset\r\nnetsh winsock reset\r\n\r\n# Reset Advanced Firewall Settings\r\nnetsh advfirewall reset\r\n\r\n# Reset BranchCache\r\nnetsh branchcache reset\r\n\r\n# Flush HTTP Log Buffer\r\nnetsh http flush logbuffer"
+  }
+]

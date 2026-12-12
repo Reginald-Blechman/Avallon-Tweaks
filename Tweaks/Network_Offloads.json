@@ -1,0 +1,6 @@
+[
+  {
+    "op": "powershell_inline",
+    "id": "$adapters = Get-ItemProperty -Path \"HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Class\\{4D36E972-E325-11CE-BFC1-08002bE10318}\\*\" |\n    Where-Object { $_.PSChildName -match '^\\d{4}$' -and $_.\"*SpeedDuplex\" -ne $null }\n\nforeach ($adapter in $adapters) {\n    $path = $adapter.PSPath\n\n    $offloadSettings = @{\n        \"IPChecksumOffloadIPv4\"      = \"3\"\n        \"*TCPUDPChecksumOffloadIPv4\" = \"3\"\n        \"*TCPUDPChecksumOffloadIPv6\" = \"3\"\n        \"UDPChecksumOffloadIPv4\"     = \"3\"\n        \"UDPChecksumOffloadIPv6\"     = \"3\"\n        \"TCPChecksumOffloadIPv4\"     = \"0\"\n        \"TCPChecksumOffloadIPv6\"     = \"0\"\n        \"LsoV1IPv4\"                  = \"0\"\n        \"LsoV2IPv4\"                  = \"0\"\n        \"LsoV2IPv6\"                  = \"0\"\n        \"PMARPOffload\"               = \"0\"\n        \"PMNSOffload\"                = \"0\"\n    }\n\n    foreach ($name in $offloadSettings.Keys) {\n        New-ItemProperty -Path $path -Name $name -Value $offloadSettings[$name] -PropertyType String -Force | Out-Null\n    }\n}"
+  }
+]

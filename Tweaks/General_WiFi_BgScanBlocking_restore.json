@@ -1,0 +1,6 @@
+[
+  {
+    "op": "powershell_inline",
+    "id": "$Match = '^Global BG Scan blocking$'\n$Keywords = @('BgScanGlobalBlocking')\n\n$adapters = Get-NetAdapter -Physical | Where-Object { $_.NdisPhysicalMedium -eq 9 -or $_.PhysicalMediaType -match '802\\.11' }\n\nforeach ($adapter in $adapters) {\n    foreach ($prop in Get-NetAdapterAdvancedProperty -Name $adapter.Name) {\n        if ($Keywords -notcontains $prop.RegistryKeyword -and $prop.DisplayName -notmatch $Match) { continue }\n        # Back to the default the driver declares for this property\n        $value = [string]$prop.DefaultRegistryValue\n        if (-not $value -or (@($prop.RegistryValue) -join ',') -eq $value) { continue }\n        Set-NetAdapterAdvancedProperty -Name $adapter.Name -RegistryKeyword $prop.RegistryKeyword -RegistryValue $value -NoRestart\n    }\n}"
+  }
+]

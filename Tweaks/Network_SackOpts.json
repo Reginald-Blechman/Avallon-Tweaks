@@ -1,0 +1,10 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters",
+    "name": "SackOpts",
+    "value": 0,
+    "type": "dword"
+  }
+]

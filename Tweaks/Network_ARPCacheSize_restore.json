@@ -1,0 +1,17 @@
+[
+  {
+    "op": "exec",
+    "program": "netsh",
+    "args": [
+      "int",
+      "ip",
+      "set",
+      "global",
+      "neighborcachelimit=1024"
+    ],
+    "timeoutSecs": 30,
+    "expectedExitCodes": [
+      0
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "op": "exec",
+    "program": "netsh",
+    "args": [
+      "int",
+      "tcp",
+      "set",
+      "global",
+      "maxsynretransmissions=2"
+    ],
+    "timeoutSecs": 30,
+    "expectedExitCodes": [
+      0
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+[
+  {
+    "op": "powershell_inline",
+    "id": "$Match = '802\\.11 ?a/b/g'\r\n\r\n$adapters = Get-NetAdapter -Physical | Where-Object { $_.NdisPhysicalMedium -eq 9 -or $_.PhysicalMediaType -match '802\\.11' }\r\n\r\nforeach ($adapter in $adapters) {\r\n    foreach ($prop in Get-NetAdapterAdvancedProperty -Name $adapter.Name) {\r\n        if ($prop.DisplayName -notmatch $Match) { continue }\r\n        # Back to the default the driver declares for this property\r\n        $value = [string]$prop.DefaultRegistryValue\r\n        if (-not $value -or (@($prop.RegistryValue) -join ',') -eq $value) { continue }\r\n        Set-NetAdapterAdvancedProperty -Name $adapter.Name -RegistryKeyword $prop.RegistryKeyword -RegistryValue $value -NoRestart\r\n    }\r\n}"
+  }
+]

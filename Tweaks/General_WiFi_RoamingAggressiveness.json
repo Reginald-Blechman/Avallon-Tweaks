@@ -1,0 +1,6 @@
+[
+  {
+    "op": "powershell_inline",
+    "id": "$Match = 'Roam(ing)? ?(Aggressiveness|Sensitivity|Tendency|Policy)'\r\n$Keywords = @('RoamAggressiveness', 'roamPolicy', 'RegROAMSensitiveLevel')\r\n$Prefer = @('^(\\d+\\.\\s*)?Very Low$', 'Lowest', '^(\\d+\\.\\s*)?Disabled?$', '^(\\d+\\.\\s*)?Low$', 'Conservative')\r\n\r\nfunction Get-Target($Prop) {\r\n    $display  = @($Prop.ValidDisplayValues)\r\n    $registry = @($Prop.ValidRegistryValues)\r\n\r\n    foreach ($pattern in $Prefer) {\r\n        for ($i = 0; $i -lt $display.Count; $i++) {\r\n            if ($display[$i] -match $pattern -and $i -lt $registry.Count) { return [string]$registry[$i] }\r\n        }\r\n    }\r\n}\r\n\r\n$adapters = Get-NetAdapter -Physical | Where-Object { $_.NdisPhysicalMedium -eq 9 -or $_.PhysicalMediaType -match '802\\.11' }\r\n\r\nforeach ($adapter in $adapters) {\r\n    foreach ($prop in Get-NetAdapterAdvancedProperty -Name $adapter.Name) {\r\n        if ($Keywords -notcontains $prop.RegistryKeyword -and $prop.DisplayName -notmatch $Match) { continue }\r\n        $value = Get-Target $prop\r\n        if ($null -eq $value -or (@($prop.RegistryValue) -join ',') -eq $value) { continue }\r\n        Set-NetAdapterAdvancedProperty -Name $adapter.Name -RegistryKeyword $prop.RegistryKeyword -RegistryValue $value -NoRestart\r\n    }\r\n}"
+  }
+]

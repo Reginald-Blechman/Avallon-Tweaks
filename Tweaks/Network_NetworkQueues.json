@@ -1,0 +1,170 @@
+[
+  {
+    "op": "registry_enum_subkeys",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Class\\{4D36E972-E325-11CE-BFC1-08002bE10318}\\",
+    "filter": "^\\d{4}$",
+    "commands": [
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*VMQ",
+        "value": "0",
+        "type": "string"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "VMQSupported",
+        "value": "0",
+        "type": "string"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "FecMode",
+        "value": "0",
+        "type": "string"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "TxIntModeration",
+        "value": "0",
+        "type": "string"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "RxIntModeration",
+        "value": "0",
+        "type": "string"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "DisableLLDP",
+        "value": "1",
+        "type": "string"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*HeaderDataSplit",
+        "value": "1",
+        "type": "string"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "HDSplitAlways",
+        "value": "1",
+        "type": "string"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "StoreBadPackets",
+        "value": "0",
+        "type": "string"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "RecvCompletionMethod",
+        "value": "4",
+        "type": "string"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "AsyncReceiveIndicate",
+        "value": "2",
+        "type": "string"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "DropHighlyFragmentedPacket",
+        "value": "1",
+        "type": "string"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "EnableCoalesce",
+        "value": "0",
+        "type": "string"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "SendCompletionMethod",
+        "value": "2",
+        "type": "string"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*PacketCoalescing",
+        "value": "0",
+        "type": "string"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*PacketDirect",
+        "value": "1",
+        "type": "string"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*NdisPoll",
+        "value": "1",
+        "type": "string"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*NetworkDirect",
+        "value": "0",
+        "type": "string"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "CongestionMonitoringEnable",
+        "value": "0",
+        "type": "string"
+      },
+      {
+        "op": "registry_set",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*SRIOV",
+        "value": "0",
+        "type": "string"
+      }
+    ]
+  }
+]

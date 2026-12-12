@@ -1,0 +1,130 @@
+[
+  {
+    "op": "registry_enum_subkeys",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Class\\{4D36E972-E325-11CE-BFC1-08002bE10318}\\",
+    "filter": "^\\d{4}$",
+    "commands": [
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*VMQ"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "VMQSupported"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "FecMode"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "TxIntModeration"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "RxIntModeration"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "DisableLLDP"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*HeaderDataSplit"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "HDSplitAlways"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "StoreBadPackets"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "RecvCompletionMethod"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "AsyncReceiveIndicate"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "DropHighlyFragmentedPacket"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "EnableCoalesce"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "SendCompletionMethod"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*PacketCoalescing"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*PacketDirect"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*NdisPoll"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*NetworkDirect"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "CongestionMonitoringEnable"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*SRIOV"
+      }
+    ]
+  }
+]

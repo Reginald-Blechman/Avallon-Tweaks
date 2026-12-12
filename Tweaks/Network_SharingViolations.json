@@ -1,0 +1,18 @@
+[
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\LanmanServer\\Parameters",
+    "name": "SharingViolationDelay",
+    "value": 0,
+    "type": "dword"
+  },
+  {
+    "op": "registry_set",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Services\\LanmanServer\\Parameters",
+    "name": "SharingViolationRetries",
+    "value": 0,
+    "type": "dword"
+  }
+]

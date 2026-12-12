@@ -1,0 +1,82 @@
+[
+  {
+    "op": "exec",
+    "program": "netsh",
+    "args": [
+      "int",
+      "tcp",
+      "set",
+      "supplemental",
+      "Template=Compat",
+      "CongestionProvider=CTCP"
+    ],
+    "timeoutSecs": 30,
+    "expectedExitCodes": [
+      0
+    ]
+  },
+  {
+    "op": "exec",
+    "program": "netsh",
+    "args": [
+      "int",
+      "tcp",
+      "set",
+      "supplemental",
+      "Template=Internet",
+      "CongestionProvider=CTCP"
+    ],
+    "timeoutSecs": 30,
+    "expectedExitCodes": [
+      0
+    ]
+  },
+  {
+    "op": "exec",
+    "program": "netsh",
+    "args": [
+      "int",
+      "tcp",
+      "set",
+      "supplemental",
+      "Template=Datacenter",
+      "CongestionProvider=CTCP"
+    ],
+    "timeoutSecs": 30,
+    "expectedExitCodes": [
+      0
+    ]
+  },
+  {
+    "op": "exec",
+    "program": "netsh",
+    "args": [
+      "int",
+      "tcp",
+      "set",
+      "supplemental",
+      "Template=InternetCustom",
+      "CongestionProvider=CTCP"
+    ],
+    "timeoutSecs": 30,
+    "expectedExitCodes": [
+      0
+    ]
+  },
+  {
+    "op": "exec",
+    "program": "netsh",
+    "args": [
+      "int",
+      "tcp",
+      "set",
+      "supplemental",
+      "Template=DatacenterCustom",
+      "CongestionProvider=CTCP"
+    ],
+    "timeoutSecs": 30,
+    "expectedExitCodes": [
+      0
+    ]
+  }
+]

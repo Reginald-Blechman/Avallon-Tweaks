@@ -1,0 +1,394 @@
+[
+  {
+    "op": "registry_enum_subkeys",
+    "hive": "HKLM",
+    "path": "SYSTEM\\CurrentControlSet\\Control\\Class\\{4D36E972-E325-11CE-BFC1-08002bE10318}\\",
+    "filter": "^\\d{4}$",
+    "commands": [
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*DeviceSleepOnDisconnect"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*WakeOnMagicPacket"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*WakeOnPattern"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*NicAutoPowerSaver"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "EEELinkAdvertisement"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "EnableModernStandby"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "EnablePowerManagement"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "EnablePME"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "ForceWakeFromMagicPacketOnModernStandby"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "WakeFromS5"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "WakeOn"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "WakeOnLink"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "LinkNegotiationProcess"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "WaitForValidPhyIDRead"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "WaitAutoNegComplete"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "SleepWhileWaiting"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "EnableETW"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "OBFFEnabled"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "ULPMode"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "I218DisablePLLShut"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "I218DisablePLLShutGiga"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "I219DisableK1Off"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "DisableDelayedPowerUp"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*EEE"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "DisableIntelRST"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "DisablePhyReset"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "ForceHostExitUlp"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "ForceLtrValue"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "EnableDisconnectedStandby"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "DMACoalescing"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "EnableWakeOnManagementOnTCO"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "EnablePHYFlexibleSpeed"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "EnablePHYWakeUp"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "EnableD0PHYFlexibleSpeed"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "EnableSavePowerNow"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "AutoPowerSaveModeEnabled"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "SipsEnabled"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "WakeOnFastStartup"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "ReduceSpeedOnPowerDown"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*EnableDynamicPowerGating"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "EnableD3ColdInS0"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*SSIdleTimeout"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*SSIdleTimeoutScreenOff"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "SSIdleTimeoutMS"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "LatencyToleranceReporting"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*SelectiveSuspend"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "*IdleRestriction"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "AdvancedEEE"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "ASPM"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "CLKREQ"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "EEEPlus"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "EnableAspm"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "DynamicLTR"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "EnableGreenEthernet"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "GigaLite"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "PowerDownPll"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "PowerSavingMode"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "WolShutdownLinkSpeed"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "LTROBFF"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "S0MgcPkt"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "S5WakeOnLan"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "HwOption"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "HwOptionV2"
+      },
+      {
+        "op": "registry_delete",
+        "hive": "HKLM",
+        "path": "{SubKeyPath}",
+        "name": "HwOptionV3"
+      }
+    ]
+  }
+]

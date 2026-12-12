@@ -1,0 +1,6 @@
+[
+  {
+    "op": "powershell_inline",
+    "id": "$adapters = Get-NetAdapter -Physical | Where-Object { $_.NdisPhysicalMedium -eq 9 -or $_.PhysicalMediaType -match '802\\.11' }\r\n\r\nforeach ($adapter in $adapters) {\r\n    $pm = Get-NetAdapterPowerManagement -Name $adapter.Name -ErrorAction SilentlyContinue\r\n    if ([string]$pm.AllowComputerToTurnOffDevice -eq 'Disabled') {\r\n        $pm.AllowComputerToTurnOffDevice = 'Enabled'\r\n        $pm | Set-NetAdapterPowerManagement -NoRestart\r\n    }\r\n}"
+  }
+]
